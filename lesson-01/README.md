@@ -1,3 +1,5 @@
+[← Course home](../README.md) · [All courses](https://github.com/innovzy) · [▶️ YouTube](https://www.youtube.com/@Innovzy)
+
 # Lab 1 — Compare AI Models on Real IT Tasks
 **Time:** 20–30 minutes · **Cost:** free · **Level:** beginner
 *Follow along with Lesson 01 on the [Innovzy YouTube channel](https://www.youtube.com/@Innovzy).*
@@ -14,7 +16,7 @@
 | Claude (free account) | https://claude.ai |
 | Gemini (free account) | https://gemini.google.com |
 | Windows PowerShell (or any terminal) | already on Windows |
-| Scorecard | `scorecard.csv` in this folder (open in Excel / Google Sheets) |
+| Scorecard | [`scorecard.csv`](scorecard.csv) in this folder (open in Excel / Google Sheets) |
 
 ## Step 0 — Setup (2 min)
 1. Open the three tools in three browser tabs and sign in.
@@ -102,3 +104,6 @@ Take one real task from your job this week (bug, document, SQL query). **Remove 
 
 ## Safety rule for the whole course
 Never paste passwords, API keys, customer data or confidential company code into public AI tools. Check your company's AI usage policy first.
+
+---
+[← Course home](../README.md) · [All courses](https://github.com/innovzy) · [▶️ YouTube](https://www.youtube.com/@Innovzy)
