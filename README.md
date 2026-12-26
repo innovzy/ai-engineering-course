@@ -7,9 +7,11 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 
 ## Lessons
 
-| # | Lesson | Lab guide | Files |
-|---|---|---|---|
-| 01 | The AI landscape for IT professionals | [Open the lab](lesson-01/README.md) | [Folder](lesson-01) |
+▶️ **[Watch the full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)**
+
+| # | Lesson | Video | Lab guide | Files |
+|---|---|---|---|---|
+| 01 | AI vs ML vs Deep Learning vs Generative AI | [▶️ Watch](https://youtu.be/RbjHs6hPwYk) | [Open the lab](lesson-01/README.md) | [Folder](lesson-01) |
 
 New lessons are added here as the videos are published.
 
