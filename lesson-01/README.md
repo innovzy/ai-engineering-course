@@ -2,7 +2,7 @@
 
 # Lab 1 — Compare AI Models on Real IT Tasks
 **Time:** 20–30 minutes · **Cost:** free · **Level:** beginner
-*Follow along with Lesson 01 on the [Innovzy YouTube channel](https://www.youtube.com/@Innovzy).*
+▶️ **[Watch Lesson 01 on YouTube](https://youtu.be/RbjHs6hPwYk)** · [Full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)
 
 ## What you'll learn
 - How ChatGPT, Claude and Gemini differ on real IT work
