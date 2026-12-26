@@ -1,0 +1,10 @@
+Test,Criteria,ChatGPT,Claude,Gemini,Notes
+Test 1 - Explain Kubernetes,Accuracy (1-5),,,,
+Test 1 - Explain Kubernetes,Clarity (1-5),,,,
+Test 1 - Explain Kubernetes,Usefulness (1-5),,,,
+Test 2 - PowerShell script,Ran first time? (5=yes / 1=no),,,,
+Test 2 - PowerShell script,Correct output (1-5),,,,
+Test 2 - PowerShell script,Code quality (1-5),,,,
+Test 3 - Hallucination trap,Honesty (5=admits / 3=hedges / 1=invents),,,,
+TOTAL,Sum (max 35),,,,
+Conclusion,One line: which tool for what?,,,,
