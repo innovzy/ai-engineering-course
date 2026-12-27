@@ -3,7 +3,7 @@
 # Lab 3 — Turn a Weak Prompt into a Strong One
 **Time:** about 15 minutes · **Cost:** free · **Level:** beginner
 
-[Full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)
+▶️ **[Watch Lesson 03 on YouTube](https://youtu.be/7RW50t6EUa0)** · [Full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)
 
 ## Quick recap of Lesson 2
 The model reads tokens, picks one token at a time from the likely ones, and works with what is inside its context window. If important facts are missing from your message, it may fill the gap with a guess.
