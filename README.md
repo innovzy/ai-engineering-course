@@ -12,6 +12,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | # | Lesson | Video | Lab guide | Files |
 |---|---|---|---|---|
 | 01 | AI vs ML vs Deep Learning vs Generative AI | [▶️ Watch](https://youtu.be/RbjHs6hPwYk) | [Open the lab](lesson-01/README.md) | [Folder](lesson-01) |
+| 02 | How ChatGPT Works: Tokens, Context Window and Changing Answers | [▶️ Watch](https://youtu.be/f0W-eP3iHdE) | [Open the lab](lesson-02/README.md) | [Folder](lesson-02) |
 
 New lessons are added here as the videos are published.
 
@@ -20,10 +21,12 @@ New lessons are added here as the videos are published.
 ai-engineering-course/
 ├── README.md          this page: list of all lessons
 ├── LICENSE            how you may use the files
-└── lesson-01/
-    ├── README.md      step-by-step lab guide
-    ├── big-files.ps1  script used in the lab
-    └── scorecard.csv  score sheet for Excel or Google Sheets
+├── lesson-01/
+│   ├── README.md      step-by-step lab guide
+│   ├── big-files.ps1  script used in the lab
+│   └── scorecard.csv  score sheet for Excel or Google Sheets
+└── lesson-02/
+    └── README.md      step-by-step lab guide
 ```
 
 ## Before you start
