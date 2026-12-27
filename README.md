@@ -18,6 +18,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 05 | AI Coding for Beginners: Ask, Run, Check and Fix | [▶️ Watch](https://youtu.be/8RfmLvnFVFU) | [Open the lab](lesson-05/README.md) | [Folder](lesson-05) |
 | 06 | Your First AI Program with Python and the Gemini API | [▶️ Watch](https://youtu.be/TUSuTbqwFHc) | [Open the lab](lesson-06/README.md) | [Folder](lesson-06) |
 | 07 | Build Your Own AI Chatbot: Memory, Tests and a Web Page | [▶️ Watch](https://youtu.be/MppjSu67i6s) | [Open the lab](lesson-07/README.md) | [Folder](lesson-07) |
+| 08 | Search by Meaning: Embeddings, Hybrid Search and a First RAG | [▶️ Watch](https://youtu.be/3h9OkEcSrhg) | [Open the lab](lesson-08/README.md) | [Folder](lesson-08) |
 
 New lessons are added here as the videos are published.
 
@@ -50,13 +51,20 @@ ai-engineering-course/
 │   ├── naive.py, score.py, cost.py  simple try, check and cost
 │   ├── *.csv          sample tickets and our own answers
 │   └── images/        pictures for the guide
-└── lesson-07/
+├── lesson-07/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── no_memory.py, chatbot.py  a chat without and with memory
+│   ├── helpdesk*.py, company_facts.txt  helpdesk bot with company facts
+│   ├── test_bot.py    seven tests for the bot
+│   ├── web_chat.py    the chatbot web page
+│   └── memory_cost.py, long_chat.py  measure the memory, long chats
+└── lesson-08/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── no_memory.py, chatbot.py  a chat without and with memory
-    ├── helpdesk*.py, company_facts.txt  helpdesk bot with company facts
-    ├── test_bot.py    seven tests for the bot
-    ├── web_chat.py    the chatbot web page
-    └── memory_cost.py, long_chat.py  measure the memory, long chats
+    ├── compare.py     compares four sentences by meaning
+    ├── search.py      searches in 100 notes, by words and by meaning
+    ├── test_*.py, hybrid.py  measure the searches
+    ├── answer.py      the AI answers with your notes
+    └── *.csv          100 made-up notes and the test questions
 ```
 
 ## Before you start
