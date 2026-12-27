@@ -15,6 +15,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 02 | How ChatGPT Works: Tokens, Context Window and Changing Answers | [▶️ Watch](https://youtu.be/f0W-eP3iHdE) | [Open the lab](lesson-02/README.md) | [Folder](lesson-02) |
 | 03 | Prompt Engineering Basics: Four Parts of a Clear Prompt | [▶️ Watch](https://youtu.be/7RW50t6EUa0) | [Open the lab](lesson-03/README.md) | [Folder](lesson-03) |
 | 04 | Prompting with Examples, Steps and JSON | [▶️ Watch](https://youtu.be/Efe8kVxaLrQ) | [Open the lab](lesson-04/README.md) | [Folder](lesson-04) |
+| 05 | AI Coding for Beginners: Ask, Run, Check and Fix | [▶️ Watch](https://youtu.be/8RfmLvnFVFU) | [Open the lab](lesson-05/README.md) | [Folder](lesson-05) |
 
 New lessons are added here as the videos are published.
 
@@ -31,9 +32,15 @@ ai-engineering-course/
 │   └── README.md      step-by-step lab guide
 ├── lesson-03/
 │   └── README.md      step-by-step lab guide
-└── lesson-04/
+├── lesson-04/
+│   ├── README.md      step-by-step lab guide
+│   └── ticket.json    sample file for Test 4
+└── lesson-05/
     ├── README.md      step-by-step lab guide
-    └── ticket.json    sample file for Test 4
+    ├── AGENTS.md      rules file for coding agents
+    ├── report_*.py    the report tool, step by step
+    ├── test_*.py      tests for the report tool
+    └── tickets*.csv   sample tickets, clean and messy
 ```
 
 ## Before you start
