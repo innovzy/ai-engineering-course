@@ -3,7 +3,7 @@
 # Lab 4 — Turn a Messy Ticket into Clean JSON
 **Time:** about 20 minutes · **Cost:** free · **Level:** beginner
 
-[Full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)
+▶️ **[Watch Lesson 04 on YouTube](https://youtu.be/Efe8kVxaLrQ)** · [Full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)
 
 ## Quick recap of Lesson 3
 A clear prompt has a task, context, format and limits. Check every line, because AI can add things you never said.
