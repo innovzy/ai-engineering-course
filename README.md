@@ -13,6 +13,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 |---|---|---|---|---|
 | 01 | AI vs ML vs Deep Learning vs Generative AI | [▶️ Watch](https://youtu.be/RbjHs6hPwYk) | [Open the lab](lesson-01/README.md) | [Folder](lesson-01) |
 | 02 | How ChatGPT Works: Tokens, Context Window and Changing Answers | [▶️ Watch](https://youtu.be/f0W-eP3iHdE) | [Open the lab](lesson-02/README.md) | [Folder](lesson-02) |
+| 03 | Prompt Engineering Basics: Four Parts of a Clear Prompt | [▶️ Watch](https://youtu.be/7RW50t6EUa0) | [Open the lab](lesson-03/README.md) | [Folder](lesson-03) |
 
 New lessons are added here as the videos are published.
 
@@ -25,7 +26,9 @@ ai-engineering-course/
 │   ├── README.md      step-by-step lab guide
 │   ├── big-files.ps1  script used in the lab
 │   └── scorecard.csv  score sheet for Excel or Google Sheets
-└── lesson-02/
+├── lesson-02/
+│   └── README.md      step-by-step lab guide
+└── lesson-03/
     └── README.md      step-by-step lab guide
 ```
 
