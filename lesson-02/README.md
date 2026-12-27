@@ -2,8 +2,7 @@
 
 # Lab 2 — See How ChatGPT Works: Tokens, Changing Answers and Context
 **Time:** about 15 minutes · **Cost:** free · **Level:** beginner
-
-[Full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)
+▶️ **[Watch Lesson 02 on YouTube](https://youtu.be/f0W-eP3iHdE)** · [Full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)
 
 ## Quick recap of Lesson 1
 Generative AI is the small circle inside AI. A Large Language Model (LLM) predicts the next word, and it can be confidently wrong.
