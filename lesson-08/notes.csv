@@ -1,0 +1,101 @@
+id,title,text
+N001,Reset your email password,Call the helpdesk at extension 100. They confirm who you are and give you a temporary password.
+N002,Unlock your account,"After five wrong passwords, the account is locked for 30 minutes. Wait, or call the helpdesk."
+N003,Set up two-step sign-in,Install the authenticator app on your phone and scan the code on the sign-in page.
+N004,Change your display name,HR changes the name first. The new name is shown in all apps the next day.
+N005,Shared folder access,The owner of the folder must approve the request. Ask your manager if you don't know the owner.
+N006,New employee account,HR sends the form three days before the first day. IT creates the account and the mailbox.
+N007,Employee leaves the company,The manager informs IT. The account is closed on the last working day at 18:00.
+N008,Admin rights on a laptop,"Admin rights are given for one day only, with a reason and the approval of the manager."
+N009,Sign in from a new device,You get a code on your phone. Never give this code to another person.
+N010,Temporary staff access,Accounts for contractors end after 90 days. The manager can extend them.
+N011,Laptop does not turn on,"Hold the power button for 20 seconds, connect the charger, and try again."
+N012,Laptop gets very hot,"Clean the air openings, put it on a hard table, and close programs that you don't use."
+N013,Battery empties quickly,Lower the screen brightness and check the battery report. Old batteries are replaced for free.
+N014,Screen stays black,"Press the Windows key, Ctrl, Shift and B together. This restarts the graphics."
+N015,Second monitor not found,"Check the cable, then press Windows key and P, and choose Extend."
+N016,Keyboard types wrong letters,Press the Windows key and Space to change the keyboard language.
+N017,Mouse pointer jumps,"Clean the sensor and use a mouse pad. For a wireless mouse, change the battery."
+N018,Touchpad does not react,Press the function key with the touchpad symbol. Then check the touchpad settings.
+N019,Webcam shows a black picture,Open the small camera cover. Then allow the camera in the privacy settings.
+N020,Headset has no sound,Choose the headset as the output device in the sound settings.
+N021,Colleagues cannot hear me,Choose the right microphone in the meeting settings and check the mute button on the cable.
+N022,Docking station problems,"Unplug the power of the dock for 30 seconds, then connect the laptop again."
+N023,USB stick is not allowed,Private USB sticks are blocked. Ask IT for an encrypted one.
+N024,Liquid on the laptop,"Turn it off at once, unplug it, turn it upside down, and bring it to IT. Don't turn it on."
+N025,Broken laptop screen,Bring the laptop to IT. You get a spare one until the repair is finished.
+N026,Lost or stolen device,"Call the helpdesk at once, day or night. IT locks the device and deletes the data."
+N027,Order a new laptop,The manager sends the request. Delivery takes about five working days.
+N028,Return old equipment,Bring it to the IT room on floor 1. You get a receipt.
+N029,Company phone setup,Sign in with your work account. The apps install by themselves in about 20 minutes.
+N030,Phone does not charge,Clean the charging port with a dry brush and try another cable.
+N031,Connect to office Wi-Fi,Choose Office-Staff and sign in with your work account.
+N032,Wi-Fi for guests,The reception prints a code for visitors. It works for one day.
+N033,Slow internet in the office,Use a cable if you can. Tell IT the room number and the time.
+N034,VPN from home,"Open the VPN app, sign in, and confirm on your phone."
+N035,VPN disconnects often,Restart the router and use the 5 GHz network. Then update the VPN app.
+N036,Website is blocked,Send the address and the business reason to IT security.
+N037,Network cable does not work,Try another wall socket. Many old sockets on floor 3 are not active.
+N038,Mobile hotspot,Use the company phone as a hotspot only when there is no Wi-Fi. Data is limited to 10 GB a month.
+N039,Hotel Wi-Fi rules,Always start the VPN before you open work files in a hotel or an airport.
+N040,Map a network drive,"Open File Explorer, choose Map network drive, and type the folder address from your team."
+N041,Printer prints blank pages,Replace the toner. New toner is in the cupboard next to the printer.
+N042,Paper is stuck in the printer,"Open door 2, pull the paper slowly in the direction of the arrow, and close the door."
+N043,Print in colour,Only the printer on floor 2 prints in colour. Choose it in the print window.
+N044,Print on both sides,"In the print window, choose Print on both sides. It is the standard setting."
+N045,Scan to email,"Put the paper in the top tray, touch Scan, and choose your name."
+N046,Add a printer,"Open Settings, Printers, Add device, and choose the printer of your floor."
+N047,Printer error 0x0000011b,"Remove the printer, restart the computer, and add the printer again."
+N048,Secret print jobs,Choose Secure print and set a PIN. The page comes out only after you type the PIN.
+N049,Label printer,The label printer in the store room needs the small USB driver from the software list.
+N050,Printer is offline,Check the network cable of the printer and turn it off and on.
+N051,Mailbox is full,Empty the deleted items and move old mail to the archive.
+N052,Automatic reply when you are away,"In the mail app, open Settings, Automatic replies, and set the first and last day."
+N053,Email signature,Copy the company template and change only your name and phone number.
+N054,Suspicious email,"Don't click anything. Use the Report button, and IT security checks the message."
+N055,Send a large file,Don't attach files over 20 MB. Upload the file and share a link.
+N056,Get back a deleted email,Open Deleted items and choose Recover. This works for 30 days.
+N057,Shared mailbox,The team leader decides who can read it. It appears by itself after a restart.
+N058,Encrypt an email,Type [secure] in the subject. The receiver opens the message with a code.
+N059,Spam in the inbox,Mark the message as junk. The filter learns from it.
+N060,Email rules,You can move messages to folders by sender. Rules to private addresses are blocked.
+N061,Book a meeting room,"Open the calendar, choose Rooms, and pick a free time."
+N062,Cancel a room,Delete the meeting in your calendar. The room is free again at once.
+N063,Screen in the meeting room,"Connect the cable on the table, or use the code on the screen for wireless."
+N064,Record a meeting,Tell all people first. The recording is deleted after 60 days.
+N065,Share your screen,"Share only one window, not the full screen, so nobody sees private messages."
+N066,Invite external guests,Send the meeting link to their email address. They wait until you let them in.
+N067,Live captions in meetings,Turn on Captions in the meeting menu. They help people who hear badly.
+N068,Bad video quality in calls,Turn off your camera or use a cable. Close other programs.
+N069,Chat history,Chat messages are kept for one year.
+N070,Whiteboard in meetings,Open Share and choose Whiteboard. It is saved with the meeting.
+N071,Install new software,Open the software portal and choose the program. Many programs are installed without a ticket.
+N072,Software is not in the portal,"Send a request with the name, the reason and the price."
+N073,Windows update,Updates are installed on Wednesday night. Leave the laptop connected and switched on.
+N074,Computer is very slow,"Restart it, close browser tabs, and check that 10 percent of the disk is free."
+N075,Program does not answer,"Press Ctrl, Shift and Esc, choose the program, and click End task."
+N076,Excel file opens read-only,"Another person has it open. Ask the person to close it, or work on a shared copy."
+N077,Recover an old file version,"Right click on the file, choose Version history, and open the version you want."
+N078,Get back a deleted file,Look in the recycle bin of the shared folder. Files stay there for 30 days.
+N079,Open a PDF form,Use the PDF reader from the portal. The browser cannot save all forms.
+N080,Change the language of Office,"Open Options, Language, and move your language to the top."
+N081,Browser shows old pages,Press Ctrl and F5 to load the page again without the stored copy.
+N082,Save passwords safely,Use the company password manager. Don't save passwords in the browser or in Excel.
+N083,Licence has expired,"Sign out of the program and sign in again. If it continues, open a ticket."
+N084,Database access,"The data team approves it. Write which tables you need, and for how long."
+N085,Test system login,Test accounts are different from work accounts. Ask the project leader.
+N086,Backup of your files,Files in the Documents folder are saved every night. Files on the desktop are not.
+N087,Disk is almost full,"Empty the recycle bin, then use Storage in the settings to remove temporary files."
+N088,Private data on work devices,Keep private photos and files off the work laptop. They can be deleted without a warning.
+N089,Virus warning,"Unplug the network cable, don't click the window, and call the helpdesk at once."
+N090,Lock the screen,Press the Windows key and L each time you leave your desk.
+N091,Work with AI tools,Use only the approved AI tools. Never paste customer data into them.
+N092,Clean desk rule,Put papers with names in the locked cupboard in the evening.
+N093,Lost entry card,Report it at reception. The old card is blocked and you get a new one for a small fee.
+N094,Visitor badge,Visitors get a badge at reception and must return it.
+N095,Parking place,Write your car number to the office team one day before.
+N096,Travel abroad with a laptop,Ask IT security one week before the trip. Some countries have special rules.
+N097,Work from another country,You need the approval of HR before you travel. IT opens the access for these dates.
+N098,Helpdesk hours,"Monday to Friday from 9:00 to 18:00. For emergencies, call the night number."
+N099,Open a ticket,"Write what happened, the time, and the exact error text. A screenshot helps."
+N100,Feedback about IT,Send your ideas to the IT team. We answer in one week.
