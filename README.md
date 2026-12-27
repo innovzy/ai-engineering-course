@@ -16,6 +16,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 03 | Prompt Engineering Basics: Four Parts of a Clear Prompt | [▶️ Watch](https://youtu.be/7RW50t6EUa0) | [Open the lab](lesson-03/README.md) | [Folder](lesson-03) |
 | 04 | Prompting with Examples, Steps and JSON | [▶️ Watch](https://youtu.be/Efe8kVxaLrQ) | [Open the lab](lesson-04/README.md) | [Folder](lesson-04) |
 | 05 | AI Coding for Beginners: Ask, Run, Check and Fix | [▶️ Watch](https://youtu.be/8RfmLvnFVFU) | [Open the lab](lesson-05/README.md) | [Folder](lesson-05) |
+| 06 | Your First AI Program with Python and the Gemini API | [▶️ Watch](https://youtu.be/TUSuTbqwFHc) | [Open the lab](lesson-06/README.md) | [Folder](lesson-06) |
 
 New lessons are added here as the videos are published.
 
@@ -35,12 +36,19 @@ ai-engineering-course/
 ├── lesson-04/
 │   ├── README.md      step-by-step lab guide
 │   └── ticket.json    sample file for Test 4
-└── lesson-05/
-    ├── README.md      step-by-step lab guide
-    ├── AGENTS.md      rules file for coding agents
-    ├── report_*.py    the report tool, step by step
-    ├── test_*.py      tests for the report tool
-    └── tickets*.csv   sample tickets, clean and messy
+├── lesson-05/
+│   ├── README.md      step-by-step lab guide
+│   ├── AGENTS.md      rules file for coding agents
+│   ├── report_*.py    the report tool, step by step
+│   ├── test_*.py      tests for the report tool
+│   └── tickets*.csv   sample tickets, clean and messy
+└── lesson-06/
+    ├── README.md      step-by-step lab guide, Windows and Mac
+    ├── first_ai.py    your first AI program
+    ├── sort_tickets*.py  sorts support tickets with AI
+    ├── naive.py, score.py, cost.py  simple try, check and cost
+    ├── *.csv          sample tickets and our own answers
+    └── images/        pictures for the guide
 ```
 
 ## Before you start
