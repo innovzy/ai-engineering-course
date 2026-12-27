@@ -1,0 +1,5 @@
+Helpdesk phone: extension 100, Monday to Friday, 9:00 to 18:00.
+Password reset: only by phone at extension 100. There is no online reset page.
+Wi-Fi name for staff: Office-Staff. Wi-Fi name for visitors: Office-Guest.
+Printers: floor 1 has black and white. Floor 2 has colour.
+New laptop: the manager must send the request. It takes about 5 working days.
