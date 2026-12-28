@@ -21,6 +21,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 08 | Search by Meaning: Embeddings, Hybrid Search and a First RAG | [▶️ Watch](https://youtu.be/3h9OkEcSrhg) | [Open the lab](lesson-08/README.md) | [Folder](lesson-08) |
 | 09 | Run AI on Your Own Laptop with Ollama | [▶️ Watch](https://youtu.be/Zy4mUSUJw80) | [Open the lab](lesson-09/README.md) | [Folder](lesson-09) |
 | 10 | Safe AI at Work: Hide Private Data and Stop Trick Messages | [▶️ Watch](https://youtu.be/bvGz3cdsvaE) | [Open the lab](lesson-10/README.md) | [Folder](lesson-10) |
+| 11 | RAG: Ask Your PDFs, with Page Numbers and Quotes | [▶️ Watch](https://youtu.be/SiqjEdZryN0) | [Open the lab](lesson-11/README.md) | [Folder](lesson-11) |
 
 New lessons are added here as the videos are published.
 
@@ -74,13 +75,20 @@ ai-engineering-course/
 │   ├── local_sort*.py  sorts tickets offline, simple and better version
 │   ├── tickets*.csv, my_answers*.csv  made-up tickets and our own answers
 │   └── read_image.py, *.png  reads a picture offline
-└── lesson-10/
+├── lesson-10/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── mask_patterns.py, mask.py  hide emails, phones, cards and names
+│   ├── safe_reply*.py  a safe AI reply, simple and better version
+│   ├── test_mask.py   counts what still slips through
+│   ├── hidden_text.py, trick_messages.csv  hidden instructions, tested
+│   └── *.csv, names.txt  made-up messages and test lists
+└── lesson-11/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── mask_patterns.py, mask.py  hide emails, phones, cards and names
-    ├── safe_reply*.py  a safe AI reply, simple and better version
-    ├── test_mask.py   counts what still slips through
-    ├── hidden_text.py, trick_messages.csv  hidden instructions, tested
-    └── *.csv, names.txt  made-up messages and test lists
+    ├── ask_pdf.py     ask one PDF, with page number and quote
+    ├── read_docs.py, ask_docs.py  read and ask a folder of PDFs
+    ├── test_docs.py, questions.csv  test with 16 questions
+    ├── pages_*.json   text of all pages, ready to use
+    └── documents/     four PDFs of a made-up company
 ```
 
 ## Before you start
