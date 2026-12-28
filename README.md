@@ -20,6 +20,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 07 | Build Your Own AI Chatbot: Memory, Tests and a Web Page | [▶️ Watch](https://youtu.be/MppjSu67i6s) | [Open the lab](lesson-07/README.md) | [Folder](lesson-07) |
 | 08 | Search by Meaning: Embeddings, Hybrid Search and a First RAG | [▶️ Watch](https://youtu.be/3h9OkEcSrhg) | [Open the lab](lesson-08/README.md) | [Folder](lesson-08) |
 | 09 | Run AI on Your Own Laptop with Ollama | [▶️ Watch](https://youtu.be/Zy4mUSUJw80) | [Open the lab](lesson-09/README.md) | [Folder](lesson-09) |
+| 10 | Safe AI at Work: Hide Private Data and Stop Trick Messages | [▶️ Watch](https://youtu.be/bvGz3cdsvaE) | [Open the lab](lesson-10/README.md) | [Folder](lesson-10) |
 
 New lessons are added here as the videos are published.
 
@@ -66,13 +67,20 @@ ai-engineering-course/
 │   ├── test_*.py, hybrid.py  measure the searches
 │   ├── answer.py      the AI answers with your notes
 │   └── *.csv          100 made-up notes and the test questions
-└── lesson-09/
+├── lesson-09/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── local_chat.py  ask a model on your own laptop
+│   ├── compare_models.py, tasks.json  the same work tasks, local and online
+│   ├── local_sort*.py  sorts tickets offline, simple and better version
+│   ├── tickets*.csv, my_answers*.csv  made-up tickets and our own answers
+│   └── read_image.py, *.png  reads a picture offline
+└── lesson-10/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── local_chat.py  ask a model on your own laptop
-    ├── compare_models.py, tasks.json  the same work tasks, local and online
-    ├── local_sort*.py  sorts tickets offline, simple and better version
-    ├── tickets*.csv, my_answers*.csv  made-up tickets and our own answers
-    └── read_image.py, *.png  reads a picture offline
+    ├── mask_patterns.py, mask.py  hide emails, phones, cards and names
+    ├── safe_reply*.py  a safe AI reply, simple and better version
+    ├── test_mask.py   counts what still slips through
+    ├── hidden_text.py, trick_messages.csv  hidden instructions, tested
+    └── *.csv, names.txt  made-up messages and test lists
 ```
 
 ## Before you start
