@@ -24,6 +24,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 11 | RAG: Ask Your PDFs, with Page Numbers and Quotes | [▶️ Watch](https://youtu.be/SiqjEdZryN0) | [Open the lab](lesson-11/README.md) | [Folder](lesson-11) |
 | 12 | Why RAG Gives Wrong Answers: Find the Reason, Fix It, Measure It | [▶️ Watch](https://youtu.be/WJ3PhyDopPg) | [Open the lab](lesson-12/README.md) | [Folder](lesson-12) |
 | 13 | Function Calling: How AI Uses Tools | [▶️ Watch](https://youtu.be/dPlz-DRYtIA) | [Open the lab](lesson-13/README.md) | [Folder](lesson-13) |
+| 14 | AI Agents: Build Your First Agent, with Safety Rules | [▶️ Watch](https://youtu.be/RXv82asj3rk) | [Open the lab](lesson-14/README.md) | [Folder](lesson-14) |
 
 New lessons are added here as the videos are published.
 
@@ -98,12 +99,18 @@ ai-engineering-course/
 │   ├── read_docs.py, pages_ai.json  text of all pages, ready to use
 │   ├── documents.csv  list of documents: title, valid or not
 │   └── documents/     six PDFs of a made-up company
-└── lesson-13/
+├── lesson-13/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── one_tool.py    the AI uses one tool, step by step
+│   ├── tools.py, helpdesk.py  three tools, with limits and honest errors
+│   ├── test_tools.py, questions.csv  test with 14 questions
+│   └── tickets.json, stock.json  made-up tickets and stock
+└── lesson-14/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── one_tool.py    the AI uses one tool, step by step
-    ├── tools.py, helpdesk.py  three tools, with limits and honest errors
-    ├── test_tools.py, questions.csv  test with 14 questions
-    └── tickets.json, stock.json  made-up tickets and stock
+    ├── simple_agent.py  Lab 1: the agent finds the cause
+    ├── agent.py       Lab 2: the agent repairs, with four safety rules
+    ├── test_agent.py  runs the agent many times and counts
+    └── company.py, outages.json  the made-up company and its problems
 ```
 
 ## Before you start
