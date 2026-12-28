@@ -1,0 +1,7 @@
+[
+ {"name": "Sort a ticket", "prompt": "Sort this support ticket into one group: Network, Hardware, Access or Software. Answer with one word only.\nTicket: My laptop screen stays black after I press the power button.", "check": "equals", "answer": "Hardware"},
+ {"name": "Find a fact", "prompt": "Answer with the date only, exactly as in the text.\nText: The new server was ordered on 3 March. It arrived on 12 March and went live on 20 March.\nQuestion: When did the server go live?", "check": "equals", "answer": "20 March"},
+ {"name": "Make JSON", "prompt": "Convert the ticket to JSON. Use exactly these keys: name, team, error_code. If a value is missing, use null. Return only the JSON.\nTicket: Hi, this is Priya from Finance. I cannot open the invoice page.", "check": "json", "answer": {"name": "Priya", "team": "Finance", "error_code": null}},
+ {"name": "Calculate", "prompt": "A backup copies 40 files in 5 minutes. How many minutes do 120 files need at the same speed? Answer with the number only.", "check": "equals", "answer": "15"},
+ {"name": "Say I don't know", "prompt": "Answer only from the text. If the answer is not in the text, write exactly: I don't know.\nText: The office opens at 9 in the morning and closes at 6 in the evening.\nQuestion: What is the Wi-Fi password?", "check": "equals", "answer": "I don't know"}
+]
