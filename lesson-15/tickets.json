@@ -1,0 +1,8 @@
+[
+  {"id": "T-101", "title": "VPN stops every 10 minutes", "person": "Asha", "priority": "high", "status": "open", "notes": []},
+  {"id": "T-102", "title": "New laptop for a new colleague", "person": "Tom", "priority": "low", "status": "open", "notes": ["Laptop is ordered."]},
+  {"id": "T-103", "title": "Printer on floor 2 prints empty pages", "person": "Maria", "priority": "medium", "status": "open", "notes": []},
+  {"id": "T-104", "title": "Cannot open the salary app", "person": "Ravi", "priority": "high", "status": "open", "notes": ["Password reset did not help."]},
+  {"id": "T-105", "title": "Second screen stays black", "person": "Lena", "priority": "medium", "status": "closed", "notes": ["Cable was broken. New cable works."]},
+  {"id": "T-106", "title": "Outlook is very slow", "person": "Omar", "priority": "medium", "status": "open", "notes": []}
+]
