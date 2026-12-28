@@ -1,0 +1,7 @@
+question,must_have,must_not,places
+"I found a free tool. Whose manager do I ask when the check takes too long, and what is the extension?",(?=.*210),,it-handbook.pdf:5 phone-list.pdf:3
+"I want to talk to the person who signs off phones for field staff. Who is it?",team lead,,equipment-list.pdf:1
+"The travel desk is on extension 300. Which team is on the third floor, and when is the best time to call them?",(?=.*Finance)(?=.*10)(?=.*4),,phone-list.pdf:2
+"My tablet has a broken screen. How long is the repair, and who approved the tablet when I got it? Give the name.",(?=.*\b7\b|.*seven)(?=.*Neha),,equipment-list.pdf:2 equipment-list.pdf:1 phone-list.pdf:3
+"The team that must say yes to a trip to another country: what is the extension of the person for expenses in this team?",315,,travel-policy-2026.pdf:2 phone-list.pdf:2
+"Our office has a broken lift. How fast must the owner repair it, and what is the name of our facilities manager?",(?=.*two|.*\b2\b)(?=.*Omar),,office-agreement-scan.pdf:2 phone-list.pdf:4

@@ -1,0 +1,9 @@
+question,must_have,must_not,places
+"I want to fly to Singapore for work. Besides my team lead, who must say yes, and on which floor do they sit?",(?=.*Finance)(?=.*third|.*3rd|.*\b3\b),,travel-policy-2026.pdf:2 phone-list.pdf:2
+"I need new software. Which team checks it, and what is the extension of their manager?",(?=.*\bIT\b)(?=.*210),,it-handbook.pdf:5 phone-list.pdf:3
+"My phone was stolen at 7 in the evening. Is the team that I must call still there?",\bno\b|\bnot\b|closed,,it-handbook.pdf:6 phone-list.pdf:3
+"Who is the manager of the team that owns the travel policy?",Lena,,travel-policy-2026.pdf:1 phone-list.pdf:2
+"The person who must approve my new office chair: next to what does this person sit?",reception,,equipment-list.pdf:1 phone-list.pdf:4
+"The laptop screen of a manager is broken. What may the repair cost, and from which repair price do we get a new laptop?",300,,equipment-list.pdf:2 it-handbook.pdf:2
+"I lost the receipt of my taxi. Who must sign the form, and how many times a year can I use it?",(?=.*team lead)(?=.*three|.*\b3\b),,travel-policy-2026.pdf:7
+"I missed my flight at night. Which extension do I call, and may I buy a new ticket myself?",(?=.*300)(?=.*\bno\b|.*\bnot\b|.*n't),,travel-policy-2026.pdf:8

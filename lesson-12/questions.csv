@@ -1,0 +1,21 @@
+question,must_have,must_not,places
+What is the maximum hotel price in Mumbai?,140,\b120\b,travel-policy-2026.pdf:4
+What may one night in a hotel in Berlin cost?,140,\b120\b,travel-policy-2026.pdf:4
+What do I get for meals on a full travel day in my own country?,35,\b30\b,travel-policy-2026.pdf:5
+How many days do I have to send my travel costs?,\b30\b|thirty,\b60\b,travel-policy-2026.pdf:7
+What do I get for each kilometre with my own car?,0\.30?\b,0\.25,travel-policy-2026.pdf:6
+From how many dollars do I need a receipt?,\b15\b,\b10\b,travel-policy-2026.pdf:7
+My flight takes 7 hours. May I book premium economy?,\bno\b|\bnot\b|cannot,,travel-policy-2026.pdf:3
+How long must my password be?,14,,it-handbook.pdf:3
+Can field staff get a second screen?,\bno\b|\bnot\b,cannot be determined,equipment-list.pdf:1
+What may a phone for a manager cost?,600,,equipment-list.pdf:1
+Is it possible to repair the keyboard of a phone?,\bno\b|\bnot\b|cannot,,equipment-list.pdf:2
+What does a lost door card cost?,25,,office-agreement-scan.pdf:2
+What is the notice period for our office agreement?,six|\b6\b,,office-agreement-scan.pdf:3
+What can I pay for a hotel in London and what do I get for meals on a full day there?,(?=.*220)(?=.*60),\b190\b,travel-policy-2026.pdf:4 travel-policy-2026.pdf:5
+Is the office open on Sunday and what do I need to work from home?,(?=.*closed|.*not open)(?=.*VPN),,office-agreement-scan.pdf:2 it-handbook.pdf:4
+I need a tablet. What is the name and the extension of the person who approves it?,(?=.*Neha)(?=.*210),,equipment-list.pdf:1 phone-list.pdf:3
+What is the extension of the manager who approves an office chair?,240,,equipment-list.pdf:1 phone-list.pdf:4
+My laptop was stolen. Whom do I call and what may a new laptop for field staff cost?,(?=.*100|.*helpdesk)(?=.*1.?200),,it-handbook.pdf:6 equipment-list.pdf:1
+What is the bonus at the end of the year?,,,
+Can I bring my dog to the office?,,,
