@@ -25,6 +25,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 12 | Why RAG Gives Wrong Answers: Find the Reason, Fix It, Measure It | [▶️ Watch](https://youtu.be/WJ3PhyDopPg) | [Open the lab](lesson-12/README.md) | [Folder](lesson-12) |
 | 13 | Function Calling: How AI Uses Tools | [▶️ Watch](https://youtu.be/dPlz-DRYtIA) | [Open the lab](lesson-13/README.md) | [Folder](lesson-13) |
 | 14 | AI Agents: Build Your First Agent, with Safety Rules | [▶️ Watch](https://youtu.be/RXv82asj3rk) | [Open the lab](lesson-14/README.md) | [Folder](lesson-14) |
+| 15 | What Is MCP? Build Your Own MCP Server | [▶️ Watch](https://youtu.be/5onOv6lt7wg) | [Open the lab](lesson-15/README.md) | [Folder](lesson-15) |
 
 New lessons are added here as the videos are published.
 
@@ -105,12 +106,19 @@ ai-engineering-course/
 │   ├── tools.py, helpdesk.py  three tools, with limits and honest errors
 │   ├── test_tools.py, questions.csv  test with 14 questions
 │   └── tickets.json, stock.json  made-up tickets and stock
-└── lesson-14/
+├── lesson-14/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── simple_agent.py  Lab 1: the agent finds the cause
+│   ├── agent.py       Lab 2: the agent repairs, with four safety rules
+│   ├── test_agent.py  runs the agent many times and counts
+│   └── company.py, outages.json  the made-up company and its problems
+└── lesson-15/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── simple_agent.py  Lab 1: the agent finds the cause
-    ├── agent.py       Lab 2: the agent repairs, with four safety rules
-    ├── test_agent.py  runs the agent many times and counts
-    └── company.py, outages.json  the made-up company and its problems
+    ├── look.py        shows the tools of any MCP server
+    ├── ask_mcp.py     the AI uses an MCP server
+    ├── tickets_server.py, tickets.json  Lab 2: our own server, made-up tickets
+    ├── test_mcp.py    test with 8 questions
+    └── bad_server.py  safety test: a bad copy of our server
 ```
 
 ## Before you start
