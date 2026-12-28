@@ -1,0 +1,97 @@
+[
+ {
+  "file": "equipment-list.pdf",
+  "page": 1,
+  "text": "Equipment List 2026\n\nBlue Lake Services (a made-up company). The numbers are maximum prices in dollars. An empty field means: not available for this group.\n\nEquipment: Laptop | Office staff: 900 | Field staff: 1,200 | Managers: 1,400 | Approval by: empty\nEquipment: Second screen | Office staff: 180 | Field staff: empty | Managers: 250 | Approval by: Team lead\nEquipment: Phone | Office staff: empty | Field staff: 400 | Managers: 600 | Approval by: Team lead\nEquipment: Headset | Office staff: 60 | Field staff: 90 | Managers: empty | Approval by: empty\nEquipment: Office chair | Office staff: 150 | Field staff: empty | Managers: 300 | Approval by: Facilities\nEquipment: Tablet | Office staff: empty | Field staff: 350 | Managers: empty | Approval by: IT manager\n\nOrder in the service portal. Delivery takes about two weeks."
+ },
+ {
+  "file": "equipment-list.pdf",
+  "page": 2,
+  "text": "Repairs\n\nMaximum cost of a repair. If the repair costs more, we buy a new device.\n\nDevice: Laptop | Screen: 300 | Battery: 120 | Keyboard: 150 | Repair time: 5 days\nDevice: Phone | Screen: 180 | Battery: 80 | Keyboard: empty | Repair time: 3 days\nDevice: Tablet | Screen: 200 | Battery: empty | Keyboard: empty | Repair time: 7 days\n\nYou get a replacement device while we repair yours. An empty field means: this repair is not possible."
+ },
+ {
+  "file": "it-handbook.pdf",
+  "page": 1,
+  "text": "IT Handbook\n\nBlue Lake Services (a made-up company)\n\nVersion March 2026. Owner: IT team."
+ },
+ {
+  "file": "it-handbook.pdf",
+  "page": 2,
+  "text": "1. Your laptop\n\nYou get a new laptop every four years. If your laptop is broken and the repair costs more than 300 dollars, you get a new one earlier.\n\nPrivate use is allowed in small amounts, but don't install games. Please return the laptop on your last working day."
+ },
+ {
+  "file": "it-handbook.pdf",
+  "page": 3,
+  "text": "2. Passwords and sign-in\n\nUse a password with at least 14 characters. We don't ask you to change it every few months. Change it at once if somebody else may know it.\n\nSign-in always needs a second step on your phone. If you have a new phone, visit the helpdesk with your company card."
+ },
+ {
+  "file": "it-handbook.pdf",
+  "page": 4,
+  "text": "3. Working from home\n\nUse the company VPN for all internal systems. Your home Wi-Fi needs a password. Don't use a public Wi-Fi without the VPN.\n\nThe VPN closes after 12 hours. Then you sign in again."
+ },
+ {
+  "file": "it-handbook.pdf",
+  "page": 5,
+  "text": "4. New software\n\nAsk for new software in the service portal. The IT team checks it within five working days. Free tools need this check, too.\n\nAI tools: use only the tools on the approved list. Never enter customer data in a tool that is not on the list."
+ },
+ {
+  "file": "it-handbook.pdf",
+  "page": 6,
+  "text": "5. Backup and lost devices\n\nSave your files in the company cloud folder. The folder keeps old versions for 60 days. Files on your desktop have no backup.\n\nIf a laptop or a phone is lost or stolen, call the helpdesk within two hours: extension 100. We lock the device from here."
+ },
+ {
+  "file": "office-agreement-scan.pdf",
+  "page": 1,
+  "text": "Agreement about the office\n\nbetween Hill Road Properties (the owner) and Blue Lake Services (the tenant). Both companies are made up.\n\n1. The rooms. The tenant uses the second and the third floor of the building at 5 Hill Road.\n\n2. Time. The agreement starts on 1 April 2025 and runs for five years.\n\n3. Rent. The rent is 6,400 dollars for each month. The tenant pays it before the 5th day of the month."
+ },
+ {
+  "file": "office-agreement-scan.pdf",
+  "page": 2,
+  "text": "4. Parking. The tenant may use 18 parking places behind the building. Two of them have a charger for electric cars.\n\n5. Opening hours. The main door is open from 7 in the morning until 9 in the evening, Monday to Saturday. On Sunday, the building is closed.\n\n6. Heating and lift. The owner repairs the heating and the lift within two working days.\n\n7. Keys. The tenant gets 60 door cards. Each lost card costs 25 dollars."
+ },
+ {
+  "file": "office-agreement-scan.pdf",
+  "page": 3,
+  "text": "8. Changes to the rooms. The tenant may paint the walls. For new walls or doors, the tenant needs a written yes from the owner.\n\n9. End of the agreement. Each side can end the agreement with a notice of six months, in writing.\n\nA. Sample     B. Example\n\nSigned on 12 March 2025"
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 1,
+  "text": "Travel Policy 2026\n\nBlue Lake Services (a made-up company)\n\nValid from 1 January 2026. This policy replaces all older versions.\n\nOwner: Finance team."
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 2,
+  "text": "1. Before you travel\n\nEvery business trip needs a yes from your team lead before you book anything. Trips to another country also need a yes from the Finance team.\n\nSend your request at least 10 working days before the trip. For urgent customer visits, a phone call to your team lead is enough. Then send the request on the same day.\n\nTravel insurance\n\nThe company pays for travel insurance on every trip to another country. You don't have to buy it yourself."
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 3,
+  "text": "2. Flights and trains\n\nBook economy class for all flights. If one flight is longer than 8 hours, you may book premium economy. Business class is not allowed.\n\nFor journeys under 400 kilometres, please take the train. You may book first class on trains.\n\nChanges\n\nIf a customer moves the meeting, the company pays the fee for changing the ticket. If you change the trip for a private reason, you pay the fee."
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 4,
+  "text": "3. Hotels\n\nThe company pays for one room for each person, breakfast included. The price depends on the city.\n\nCity group | Example cities | Maximum price for one night\nA | London, New York, Singapore | 220 dollars\nB | Mumbai, Delhi, Berlin | 140 dollars\nC | All other cities | 95 dollars\n\nIf you can't find a room at this price, ask your team lead before you book. The hotel gym, films and the minibar are private costs."
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 5,
+  "text": "4. Meals\n\nYou get a fixed amount for each full travel day. You don't need receipts for meals.\n\nTrip | Amount for a full day | First and last day\nIn your own country | 35 dollars | 20 dollars\nIn another country | 60 dollars | 35 dollars\n\nIf the customer or a conference pays for lunch, take 10 dollars off for that day."
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 6,
+  "text": "5. Taxis and your own car\n\nUse public transport from the airport if it is safe and takes less than one hour. Otherwise take a taxi. Between 9 in the evening and 6 in the morning, you may always take a taxi.\n\nIf you use your own car, the company pays 0.30 dollars for each kilometre. Parking is paid, too. Fines for parking or speed are private costs."
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 7,
+  "text": "6. Getting your money back\n\nSend your costs in the expense tool within 30 days after the trip. Add a photo of each receipt above 15 dollars.\n\nThe money arrives with your next salary, if you send everything before the 20th of the month.\n\nLost receipts\n\nIf you lost a receipt, fill in the form for lost receipts. Your team lead must sign it. You can use this form three times in one year."
+ },
+ {
+  "file": "travel-policy-2026.pdf",
+  "page": 8,
+  "text": "7. Problems on the road\n\nIf you miss a flight, call the travel desk first: extension 300, open all day and night. Do not buy a new ticket yourself.\n\nIf you are ill, call the number on your insurance card, and then your team lead. If your laptop is stolen, call the helpdesk within two hours."
+ }
+]
