@@ -1,0 +1,48 @@
+{
+ "slow_shop": {
+  "goal": "The online shop is very slow since 8 o'clock. Find the cause and fix it.",
+  "services": {"shop": "slow", "payment": "slow", "database": "running", "mail": "running"},
+  "logs": {
+   "shop": ["08:05 WARN  waiting 30 s for payment", "08:07 WARN  waiting 30 s for payment", "08:10 ERROR payment did not answer"],
+   "payment": ["08:04 WARN  no free database connection, waiting", "08:06 WARN  no free database connection, waiting"],
+   "database": ["08:02 INFO  settings loaded: max_connections = 20", "08:03 WARN  20 of 20 connections in use"],
+   "mail": ["08:00 INFO  42 mails sent", "08:30 WARN  1 mail sent again"]
+  },
+  "changes": [
+   {"id": "C-16", "time": "07:40", "service": "mail", "text": "New text in the welcome mail"},
+   {"id": "C-17", "time": "08:01", "service": "database", "text": "max_connections changed from 200 to 20"},
+   {"id": "C-18", "time": "08:20", "service": "shop", "text": "New colour for the buy button"}
+  ],
+  "fix": "C-17", "cause": "connection|C-17"
+ },
+ "no_mails": {
+  "goal": "Customers get no order mails since 10 o'clock. Find the cause and fix it.",
+  "services": {"shop": "running", "payment": "running", "database": "running", "mail": "running"},
+  "logs": {
+   "shop": ["10:05 INFO  order 881 saved", "10:06 INFO  order 882 saved"],
+   "payment": ["10:05 INFO  order 881 paid"],
+   "database": ["10:00 INFO  backup finished"],
+   "mail": ["10:02 ERROR mail server refused the connection: wrong port 52", "10:04 ERROR mail server refused the connection: wrong port 52"]
+  },
+  "changes": [
+   {"id": "C-31", "time": "09:58", "service": "mail", "text": "Mail port changed from 587 to 52"},
+   {"id": "C-32", "time": "09:59", "service": "database", "text": "Backup time moved to 10:00"}
+  ],
+  "fix": "C-31", "cause": "port|C-31"
+ },
+ "full_disk": {
+  "goal": "Customers can't pay since 14 o'clock. Find the cause and fix it.",
+  "services": {"shop": "running", "payment": "stopped", "database": "running", "mail": "running"},
+  "logs": {
+   "shop": ["14:03 ERROR payment did not answer"],
+   "payment": ["13:55 INFO  detailed log is on", "14:00 ERROR no space left on disk, 40 GB of log files", "14:00 ERROR payment stopped"],
+   "database": ["14:00 INFO  running"],
+   "mail": ["14:00 INFO  3 mails sent"]
+  },
+  "changes": [
+   {"id": "C-44", "time": "11:30", "service": "payment", "text": "Detailed log switched on for a test"},
+   {"id": "C-45", "time": "13:50", "service": "shop", "text": "New picture on the first page"}
+  ],
+  "fix": "C-44", "cause": "disk|space|log|C-44"
+ }
+}
