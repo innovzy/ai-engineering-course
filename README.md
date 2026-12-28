@@ -22,6 +22,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 09 | Run AI on Your Own Laptop with Ollama | [▶️ Watch](https://youtu.be/Zy4mUSUJw80) | [Open the lab](lesson-09/README.md) | [Folder](lesson-09) |
 | 10 | Safe AI at Work: Hide Private Data and Stop Trick Messages | [▶️ Watch](https://youtu.be/bvGz3cdsvaE) | [Open the lab](lesson-10/README.md) | [Folder](lesson-10) |
 | 11 | RAG: Ask Your PDFs, with Page Numbers and Quotes | [▶️ Watch](https://youtu.be/SiqjEdZryN0) | [Open the lab](lesson-11/README.md) | [Folder](lesson-11) |
+| 12 | Why RAG Gives Wrong Answers: Find the Reason, Fix It, Measure It | [▶️ Watch](https://youtu.be/WJ3PhyDopPg) | [Open the lab](lesson-12/README.md) | [Folder](lesson-12) |
 
 New lessons are added here as the videos are published.
 
@@ -82,13 +83,20 @@ ai-engineering-course/
 │   ├── test_mask.py   counts what still slips through
 │   ├── hidden_text.py, trick_messages.csv  hidden instructions, tested
 │   └── *.csv, names.txt  made-up messages and test lists
-└── lesson-11/
+├── lesson-11/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── ask_pdf.py     ask one PDF, with page number and quote
+│   ├── read_docs.py, ask_docs.py  read and ask a folder of PDFs
+│   ├── test_docs.py, questions.csv  test with 16 questions
+│   ├── pages_*.json   text of all pages, ready to use
+│   └── documents/     four PDFs of a made-up company
+└── lesson-12/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── ask_pdf.py     ask one PDF, with page number and quote
-    ├── read_docs.py, ask_docs.py  read and ask a folder of PDFs
-    ├── test_docs.py, questions.csv  test with 16 questions
-    ├── pages_*.json   text of all pages, ready to use
-    └── documents/     four PDFs of a made-up company
+    ├── rag.py         ask the documents, with four fixes to switch on
+    ├── test_rag.py, questions*.csv  measure every fix
+    ├── read_docs.py, pages_ai.json  text of all pages, ready to use
+    ├── documents.csv  list of documents: title, valid or not
+    └── documents/     six PDFs of a made-up company
 ```
 
 ## Before you start
