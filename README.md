@@ -23,6 +23,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 10 | Safe AI at Work: Hide Private Data and Stop Trick Messages | [▶️ Watch](https://youtu.be/bvGz3cdsvaE) | [Open the lab](lesson-10/README.md) | [Folder](lesson-10) |
 | 11 | RAG: Ask Your PDFs, with Page Numbers and Quotes | [▶️ Watch](https://youtu.be/SiqjEdZryN0) | [Open the lab](lesson-11/README.md) | [Folder](lesson-11) |
 | 12 | Why RAG Gives Wrong Answers: Find the Reason, Fix It, Measure It | [▶️ Watch](https://youtu.be/WJ3PhyDopPg) | [Open the lab](lesson-12/README.md) | [Folder](lesson-12) |
+| 13 | Function Calling: How AI Uses Tools | [▶️ Watch](https://youtu.be/dPlz-DRYtIA) | [Open the lab](lesson-13/README.md) | [Folder](lesson-13) |
 
 New lessons are added here as the videos are published.
 
@@ -90,13 +91,19 @@ ai-engineering-course/
 │   ├── test_docs.py, questions.csv  test with 16 questions
 │   ├── pages_*.json   text of all pages, ready to use
 │   └── documents/     four PDFs of a made-up company
-└── lesson-12/
+├── lesson-12/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── rag.py         ask the documents, with four fixes to switch on
+│   ├── test_rag.py, questions*.csv  measure every fix
+│   ├── read_docs.py, pages_ai.json  text of all pages, ready to use
+│   ├── documents.csv  list of documents: title, valid or not
+│   └── documents/     six PDFs of a made-up company
+└── lesson-13/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── rag.py         ask the documents, with four fixes to switch on
-    ├── test_rag.py, questions*.csv  measure every fix
-    ├── read_docs.py, pages_ai.json  text of all pages, ready to use
-    ├── documents.csv  list of documents: title, valid or not
-    └── documents/     six PDFs of a made-up company
+    ├── one_tool.py    the AI uses one tool, step by step
+    ├── tools.py, helpdesk.py  three tools, with limits and honest errors
+    ├── test_tools.py, questions.csv  test with 14 questions
+    └── tickets.json, stock.json  made-up tickets and stock
 ```
 
 ## Before you start
