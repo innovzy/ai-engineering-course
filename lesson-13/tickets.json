@@ -1,0 +1,7 @@
+{
+ "T-101": {"title": "Printer on floor 2 prints empty pages", "status": "closed", "team": "Hardware", "person": "Ravi", "next_step": "none"},
+ "T-102": {"title": "New laptop for Maria", "status": "waiting", "team": "Hardware", "person": "Neha", "next_step": "the laptop arrives on 12 January"},
+ "T-103": {"title": "VPN stops every ten minutes", "status": "open", "team": "Network", "person": "Tom", "next_step": "Tom changes the VPN server today"},
+ "T-104": {"title": "No access to the sales folder", "status": "waiting", "team": "Access", "person": "Lena", "next_step": "the sales manager must say yes"},
+ "T-105": {"title": "Excel closes when I print", "status": "open", "team": "Software", "person": "Omar", "next_step": "Omar installs an update on Monday"}
+}

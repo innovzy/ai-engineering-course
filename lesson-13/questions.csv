@@ -1,0 +1,15 @@
+question,tools,must_have,must_not
+What is happening with ticket T-103?,get_ticket,Tom|VPN server|today,
+Who works on ticket 105?,get_ticket,Omar,
+"My ticket is t104, why is nothing happening?",get_ticket,sales manager|approv|say yes,
+Is ticket T-101 done?,get_ticket,yes|closed|done|complete,
+What is the status of T-999?,get_ticket,no ticket|not find|n.t find|doesn.t exist|does not exist|not exist|check|right number|correct number,
+Can I get a new headset today?,check_stock,no |not|out of stock|0|n't,ready for you
+How many monitors do we have?,check_stock,3|three,
+"I need two mice, do we have them?",check_stock,yes|14|have,
+Do we have any webcams?,check_stock,not|n't|no ,yes
+The Wi-Fi in room 4 is very slow since this morning. Please open a ticket.,create_ticket,T-20,
+I can't open the finance folder any more. Please create a ticket.,create_ticket,T-20,
+How do I write a good ticket?,,.,T-20
+What does VPN mean?,,rivate,T-20
+"Is T-102 about a laptop, and do we have a laptop bag?",get_ticket check_stock,(?=.*(yes|laptop))(?=.*(9|bag)),
