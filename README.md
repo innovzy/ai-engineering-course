@@ -5,6 +5,8 @@
 Free lab files for the **AI Engineering** series by Girish on [Innovzy](https://www.youtube.com/@Innovzy).
 Made for IT professionals: developers, testers, architects, leads and managers.
 
+This course gives you a practical base in AI engineering: 20 short lessons with real labs. It covers all the main topics, but not every detail. It does not cover AI maths, training large models, or running AI at large scale.
+
 ## Lessons
 
 ▶️ **[Watch the full free course playlist](https://www.youtube.com/playlist?list=PLcnB4jJpqhM8)**
