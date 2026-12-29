@@ -101,7 +101,7 @@ Why? The rule "use only the facts" was too strong, so the bot ignored what the u
 ### Step 4 — The fix
 [helpdesk.py](helpdesk.py) has one more sentence: *"Always remember and use what the user told you in this chat, like a name or a laptop."* Change the import back to `from helpdesk import ask` and run the tests again.
 
-**My real results:** 7 of 7, three times.
+**My real results:** 7 of 7, three times. (Later, I made the two "only IT" tests stricter: the answer must have the words "help with IT".)
 
 ### Step 5 — The web page
 ```
