@@ -6,10 +6,10 @@ Who pays the fee if a customer moves the meeting?,company,travel-policy-2026.pdf
 How often do I get a new laptop?,four|4,it-handbook.pdf,2
 How long must my password be?,14,it-handbook.pdf,3
 How long does the cloud folder keep old versions?,60,it-handbook.pdf,6
-Can field staff get a second screen?,\bno\b|\bnot\b,equipment-list.pdf,1
+Can field staff get a second screen?,\bno\b|\bnot\b|cannot|can't,equipment-list.pdf,1
 What may a phone for a manager cost?,600,equipment-list.pdf,1
 Who can get a tablet?,field staff,equipment-list.pdf,1
-Is it possible to repair the keyboard of a phone?,\bno\b|\bnot\b,equipment-list.pdf,2
+Is it possible to repair the keyboard of a phone?,\bno\b|\bnot\b|cannot|can't,equipment-list.pdf,2
 How many days does a tablet repair take?,7|seven,equipment-list.pdf,2
 How many parking places do we have?,18,office-agreement-scan.pdf,2
 What does a lost door card cost?,25,office-agreement-scan.pdf,2

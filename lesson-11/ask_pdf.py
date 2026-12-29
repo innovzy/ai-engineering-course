@@ -55,7 +55,7 @@ r = json.loads(reply.output_text)
 if not r["found"]:
     print("Not in this document. Please ask the Finance team.")
 else:
-    ok = r["page"] - 1 in best and plain(r["quote"]) in plain(pages[r["page"] - 1])
+    ok = plain(r["quote"]) and r["page"] - 1 in best and plain(r["quote"]) in plain(pages[r["page"] - 1])
     print("Answer:", r["answer"])
     print("Page:", r["page"])
     print("Quote:", r["quote"])

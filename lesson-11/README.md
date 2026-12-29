@@ -19,7 +19,7 @@ A chatbot was never trained on your company's documents. So we first **find** th
 | 4. Check | Normal Python code looks for the quote on the page |
 
 ## What you need
-- Python 3.10 or newer, and the package and the key from Lesson 6
+- Python 3.11 or newer, and the package and the key from Lesson 6
 - One more free package:
 ```
 pip install pypdf
