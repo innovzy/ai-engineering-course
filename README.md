@@ -27,6 +27,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 14 | AI Agents: Build Your First Agent, with Safety Rules | [▶️ Watch](https://youtu.be/RXv82asj3rk) | [Open the lab](lesson-14/README.md) | [Folder](lesson-14) |
 | 15 | What Is MCP? Build Your Own MCP Server | [▶️ Watch](https://youtu.be/5onOv6lt7wg) | [Open the lab](lesson-15/README.md) | [Folder](lesson-15) |
 | 16 | 1 Agent or 10? Multi-Agent AI Systems | [▶️ Watch](https://youtu.be/X4H6TaXh3z8) | [Open the lab](lesson-16/README.md) | [Folder](lesson-16) |
+| 17 | Is Your AI Good? Evals: How to Test Your AI | [▶️ Watch](https://youtu.be/8aiDKgzeveo) | [Open the lab](lesson-17/README.md) | [Folder](lesson-17) |
 
 New lessons are added here as the videos are published.
 
@@ -120,13 +121,20 @@ ai-engineering-course/
 │   ├── tickets_server.py, tickets.json  Lab 2: our own server, made-up tickets
 │   ├── test_mcp.py    test with 8 questions
 │   └── bad_server.py  safety test: a bad copy of our server
-└── lesson-16/
+├── lesson-16/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── ai.py          asks Gemini and counts the tokens
+│   ├── review.py, notes.json  Lab 1: a writer and a reviewer
+│   ├── team.py        Lab 2: one agent against a team
+│   ├── offers/, move/  made-up offers and notes for Lab 2
+│   └── offers_solution.json, move_solution.json  the right answers
+└── lesson-17/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── ai.py          asks Gemini and counts the tokens
-    ├── review.py, notes.json  Lab 1: a writer and a reviewer
-    ├── team.py        Lab 2: one agent against a team
-    ├── offers/, move/  made-up offers and notes for Lab 2
-    └── offers_solution.json, move_solution.json  the right answers
+    ├── ai.py          asks Gemini
+    ├── bot.py, handbook.txt  the chatbot and its made-up handbook
+    ├── questions.json, run_tests.py  Lab 1: 20 test questions
+    ├── prompt_v1.txt … prompt_v5.txt  five versions of the prompt
+    └── judge.py, marked.json  Lab 2: the AI judge and its own test
 ```
 
 ## Before you start
