@@ -32,8 +32,9 @@ This course gives you a practical base in AI engineering: 20 short lessons with 
 | 17 | Is Your AI Good? Evals: How to Test Your AI | [▶️ Watch](https://youtu.be/8aiDKgzeveo) | [Open the lab](lesson-17/README.md) | [Folder](lesson-17) |
 | 18 | Prompt Injection & AI Security | [▶️ Watch](https://youtu.be/o4LgBymog2Y) | [Open the lab](lesson-18/README.md) | [Folder](lesson-18) |
 | 19 | Fine-Tune Your Own AI Model | [▶️ Watch](https://youtu.be/WKYnxkac9Vg) | [Open the lab](lesson-19/README.md) | [Folder](lesson-19) |
+| 20 | Deploy Your AI App Online | [▶️ Watch](https://youtu.be/em1ToqCNoBk) | [Open the lab](lesson-20/README.md) | [Folder](lesson-20) |
 
-New lessons are added here as the videos are published.
+All 20 lessons are published. Start with Lesson 1, and do the labs step by step.
 
 ## Folder layout
 ```
@@ -144,11 +145,17 @@ ai-engineering-course/
 │   ├── ai.py          asks Gemini
 │   ├── shop_bot.py, attacks.json  Lab 1: ten attacks on our own chatbot
 │   └── office_agent.py, mails.json  Lab 2: an agent, a hidden order and four protections
-└── lesson-19/
+├── lesson-19/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── old_tickets.json, new_tickets.json  400 tickets to learn, 40 for the exam
+│   ├── fine_tune.py, ask_model.py  Lab 1: train a tiny model, then ask it
+│   └── compare.py, ai.py  Lab 2: five ways for the same job
+└── lesson-20/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── old_tickets.json, new_tickets.json  400 tickets to learn, 40 for the exam
-    ├── fine_tune.py, ask_model.py  Lab 1: train a tiny model, then ask it
-    └── compare.py, ai.py  Lab 2: five ways for the same job
+    ├── app.py, assistant.py, handbook.txt  the app: page, limits, plan B and log
+    ├── test_app.py     Lab 1: 6 tests without the AI
+    ├── report.py, health.py  Lab 2: the report with an alarm, and the health check
+    └── requirements.txt  the packages for Streamlit Community Cloud
 ```
 
 ## Before you start
