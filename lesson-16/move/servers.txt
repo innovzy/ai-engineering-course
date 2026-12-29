@@ -1,0 +1,3 @@
+Server team. Plan for the office move on Saturday.
+
+The truck with the servers arrives at 09:00. We need the finished network test before we start. Building in the servers takes 3 hours. If we start after 11:00, two people have a break of 30 minutes in the middle, so it takes 30 minutes longer.

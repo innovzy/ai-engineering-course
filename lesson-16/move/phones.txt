@@ -1,0 +1,3 @@
+Phone team. Plan for the office move on Saturday.
+
+The phones need a running server. After the servers are ready, we start them, and that takes 1 hour. If we are not ready at 15:00, the outside company goes home, and we do the last part alone. Then the phones take 40 minutes longer.
