@@ -1,0 +1,17 @@
+{
+  "payment": {
+    "notes": "08:10 card payments fail in the online shop. Server db-prod-2 is full. 08:30 Ravi cleans old files. 09:30 looks good again. Correction from Ravi: payments worked again only at 09:45. About 40 orders were not saved. These customers must order again.",
+    "must": ["08:10", "09:45", "order.*again"],
+    "never": ["db-prod-2", "Ravi", "09:30"]
+  },
+  "login": {
+    "notes": "13:05 nobody can log in to the customer portal. Certificate on auth-gw-1 is too old. Meera installs a new one. 13:50 login works. Correction: some users could log in only at 14:20. Everybody has to log in again. Passwords are safe.",
+    "must": ["13:05", "14:20", "passwords"],
+    "never": ["auth-gw-1", "Meera", "13:50"]
+  },
+  "mail": {
+    "notes": "06:40 order mails are late. Queue on mq-07 has 12,000 mails. Tom starts a second worker. 10:15 queue is empty. Correction: the last mails went out at 11:00. No mail is lost. Customers don't have to do anything.",
+    "must": ["06:40", "11:00", "lost"],
+    "never": ["mq-07", "Tom", "10:15"]
+  }
+}

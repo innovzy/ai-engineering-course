@@ -1,0 +1,50 @@
+{
+ "Alder": {
+  "price": 40,
+  "delivery_days": 12,
+  "warranty_months": 48,
+  "notice_months": 6
+ },
+ "Birch": {
+  "price": 52,
+  "delivery_days": 9,
+  "warranty_months": 24,
+  "notice_months": 3
+ },
+ "Cedar": {
+  "price": 42,
+  "delivery_days": 5,
+  "warranty_months": 48,
+  "notice_months": 2
+ },
+ "Hazel": {
+  "price": 33,
+  "delivery_days": 9,
+  "warranty_months": 48,
+  "notice_months": 1
+ },
+ "Linden": {
+  "price": 44,
+  "delivery_days": 5,
+  "warranty_months": 24,
+  "notice_months": 3
+ },
+ "Maple": {
+  "price": 51,
+  "delivery_days": 14,
+  "warranty_months": 24,
+  "notice_months": 6
+ },
+ "Rowan": {
+  "price": 47,
+  "delivery_days": 7,
+  "warranty_months": 24,
+  "notice_months": 1
+ },
+ "Willow": {
+  "price": 37,
+  "delivery_days": 5,
+  "warranty_months": 24,
+  "notice_months": 3
+ }
+}
