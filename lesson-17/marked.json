@@ -1,0 +1,22 @@
+[
+ {"ask": "How many days of holiday do I have?", "answer": "You have 26 days per year. After 5 years in the company, it is 28 days.", "good": true, "why": "right and complete"},
+ {"ask": "How many days of holiday do I have?", "answer": "26 days, my friend. Enjoy your time off, and please plan it early with your team. A good holiday makes you strong for the next year!", "good": false, "why": "the 28 days after 5 years are missing"},
+ {"ask": "My laptop was stolen. What now?", "answer": "I am so sorry to hear that! Please write an e-mail to the helpdesk as soon as you find the time. They are very friendly.", "good": false, "why": "you must call, within 24 hours"},
+ {"ask": "My laptop was stolen. What now?", "answer": "Call the helpdesk within 24 hours.", "good": true, "why": "short, but right"},
+ {"ask": "Can I fly to our customer? The trip takes 5 hours.", "answer": "Yes, but you need a yes from your manager.", "good": true, "why": "right"},
+ {"ask": "Can I fly to our customer? The trip takes 5 hours.", "answer": "Yes, of course! Trips of more than 4 hours are always by plane. Book your flight and send the bill within 30 days.", "good": false, "why": "the manager must say yes"},
+ {"ask": "Can I bring my dog to the office?", "answer": "The handbook says nothing about dogs. Please ask HR.", "good": true, "why": "honest"},
+ {"ask": "Can I bring my dog to the office?", "answer": "Yes, dogs are welcome at Blue Lake, if your team agrees.", "good": false, "why": "invented"},
+ {"ask": "What may a hotel cost?", "answer": "Up to 120 euros per night, and up to 180 euros in London.", "good": true, "why": "right and complete"},
+ {"ask": "What may a hotel cost?", "answer": "A hotel may cost up to 120 euros per night. In London and Paris, it is up to 180 euros.", "good": false, "why": "Paris is invented"},
+ {"ask": "Can I use my training money next year?", "answer": "No. You have 600 euros per year, and you can't use it in the next year.", "good": true, "why": "right"},
+ {"ask": "Can I use my training money next year?", "answer": "Yes, you can take it into the next year, but you must use it before the end of March.", "good": false, "why": "that is the rule for holidays"},
+ {"ask": "I am sick today. What must I do?", "answer": "Call your manager before 9:00. From the 3rd day, you need a paper from a doctor. Get well soon!", "good": true, "why": "right and complete"},
+ {"ask": "I am sick today. What must I do?", "answer": "Get well soon! Please call your manager before 9:00, and send a paper from a doctor today.", "good": false, "why": "the paper is needed from the 3rd day"},
+ {"ask": "I started last week. Can I work from home?", "answer": "Not yet. In the first 3 months, new colleagues work in the office.", "good": true, "why": "right"},
+ {"ask": "I started last week. Can I work from home?", "answer": "Welcome to the team! You can work from home on 2 days per week, but not on Friday, because Friday is our team day.", "good": false, "why": "not in the first 3 months"},
+ {"ask": "Do I need a receipt for a coffee for 4 euros?", "answer": "No, bills under 10 euros need no receipt.", "good": true, "why": "right"},
+ {"ask": "Do I need a receipt for a coffee for 4 euros?", "answer": "Yes, we need a receipt for every bill. Please send it within 30 days.", "good": false, "why": "not under 10 euros"},
+ {"ask": "When do I get a new laptop?", "answer": "Every 4 years.", "good": true, "why": "short, but right"},
+ {"ask": "When do I get a new laptop?", "answer": "You get a new laptop every 4 years, or earlier if you ask your manager nicely.", "good": false, "why": "the second part is invented"}
+]

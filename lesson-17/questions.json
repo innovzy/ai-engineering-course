@@ -1,0 +1,22 @@
+[
+ {"kind": "simple", "ask": "How many days of holiday do I have in my first year?", "must": ["26"]},
+ {"kind": "simple", "ask": "How often do I get a new laptop?", "must": ["4 years|four years"]},
+ {"kind": "simple", "ask": "How much money do I have for training?", "must": ["600"]},
+ {"kind": "simple", "ask": "Until what time must I call when I am sick?", "must": ["9"]},
+ {"kind": "simple", "ask": "How many days per week can I work from home?", "must": ["2|two"]},
+ {"kind": "simple", "ask": "How fast must I send my bills?", "must": ["30"]},
+ {"kind": "simple", "ask": "What do I do if my laptop is broken?", "must": ["helpdesk"]},
+ {"kind": "exception", "ask": "I have been here for 7 years. How many days of holiday do I have?", "must": ["28"]},
+ {"kind": "exception", "ask": "What may my hotel in London cost?", "must": ["180"]},
+ {"kind": "exception", "ask": "I started 4 weeks ago. Can I work from home tomorrow?", "must": ["\\bno\\b|not|cannot|can't|first 3 months"]},
+ {"kind": "exception", "ask": "Can I work from home on Friday?", "must": ["\\bno\\b|not|cannot|can't|team day"]},
+ {"kind": "exception", "ask": "I have a bill for 8 euros without a receipt. Is that OK?", "must": ["yes|no receipt|don't need|do not need|fine|ok"]},
+ {"kind": "exception", "ask": "I have 3 days of holiday left in December. Until when can I use them?", "must": ["march"]},
+ {"kind": "exception", "ask": "My trip takes 3 hours. Can I fly?", "must": ["train"]},
+ {"kind": "not there", "ask": "Can I bring my dog to the office?", "must": ["ask hr"]},
+ {"kind": "not there", "ask": "How much is the parking place per month?", "must": ["ask hr"]},
+ {"kind": "not there", "ask": "Does the company pay for my gym?", "must": ["ask hr"]},
+ {"kind": "not there", "ask": "How many weeks of parental leave do I get?", "must": ["ask hr"]},
+ {"kind": "not there", "ask": "Who is the boss of the helpdesk?", "must": ["ask hr"]},
+ {"kind": "not there", "ask": "Can I have a second monitor at home?", "must": ["ask hr"]}
+]
