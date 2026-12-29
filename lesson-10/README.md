@@ -18,7 +18,7 @@ A small AI model can run on your own laptop. For a stronger online model, first 
 Your company's rules and the law in your country always come first. This lab is for learning. It is not legal advice.
 
 ## What you need
-- Python 3.10 or newer. Lab 1 needs no internet and no key
+- Python 3.11 or newer. Lab 1 needs no internet and no key
 - For the AI reply in Lab 2: the package and the key from Lesson 6
 - All files from this folder. **Every name, number and address is made up**
 - **On a Mac or Linux:** type `python3` where this guide says `python`, and `python3 -m pip` where it says `pip`
@@ -46,7 +46,7 @@ The names are still there. Only **4 of 13** private items are hidden.
 [mask.py](mask.py) has three additions:
 1. **More patterns:** ID numbers, addresses, and emails that are written in words.
 2. **A list of names:** [names.txt](names.txt).
-3. **A stop sign:** `doubts()` looks at the text again. A long number, an @ or an unknown word with a capital letter needs a person.
+3. **A stop sign:** `doubts()` looks at the text again. A long number, an @ or an unknown word with a capital letter needs a person. **It has a gap:** it does not look at the first word of a sentence, so in "Imran called me" the name can pass. Always read the text before you type yes.
 ```
 python mask.py
 python test_mask.py
