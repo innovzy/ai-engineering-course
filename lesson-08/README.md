@@ -58,7 +58,7 @@ The first time, the program makes the numbers for all 100 notes and saves them i
 
 **The free limit:** my free plan allows 100 texts per minute for this model. 100 notes use all of it, so you will probably see this message, and the program continues by itself after one minute:
 ```
-Free limit reached (100 texts per minute). Waiting one minute...
+Free limit reached. Waiting one minute...
 ```
 Your limits are shown in Google AI Studio.
 
