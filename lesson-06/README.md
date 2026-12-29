@@ -16,12 +16,14 @@ AI can write the code, but you check it: run it, check one answer by hand, and a
 | **Structured output** | You send the exact shape of the answer that you want, and the AI follows it |
 
 ## What you need
-- Python 3.10 or newer: https://www.python.org/downloads/
+- Python 3.11 or newer: https://www.python.org/downloads/
 - A Google account. **You must be 18 or older** to use the Gemini API (Google's terms)
 - The files from this folder
 - **On a Mac or Linux:** type `python3` where this guide says `python`, and `python3 -m pip` where it says `pip`
 
-> **Privacy:** on the free plan, Google may use your messages to improve its products and train its AI. Never send private, customer or company data. All tickets here are made up.
+> **Privacy:** on the free plan, Google may use your messages to improve its products and train its AI. Never send private, customer or company data. All tickets here are made up. Google also stores the messages for a short time (free plan: 1 day), if the code does not say `store=False`.
+
+> If the sorting program stops with an error, don't run `score.py`. The file `sorted.csv` is still from your last good run.
 
 ---
 
