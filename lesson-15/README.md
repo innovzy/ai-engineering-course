@@ -133,6 +133,8 @@ The settings change often, so follow the official pages:
 - [Visual Studio Code: MCP servers](https://code.visualstudio.com/docs/copilot/customization/mcp-servers)
 - [ChatGPT: help center](https://help.openai.com/) (search for "MCP")
 
+Our ticket server runs only on your laptop. ChatGPT needs a server with a web address, or a tunnel.
+
 ## If it doesn't work
 | Problem | Try this |
 |---|---|
