@@ -19,7 +19,7 @@ A team of agents sounds big, but it's the same AI model, asked many times. Each 
 Their first advice: **start with one agent.**
 
 ## What you need
-- Python 3.10 or newer, and the package and the key from Lesson 6. Nothing new to install
+- Python 3.11 or newer, and the package and the key from Lesson 6. Nothing new to install
 - All files from this folder, with the folders `offers` and `move`. All companies and people are **made up**
 - **On a Mac or Linux:** type `python3` where this guide says `python`
 
@@ -53,6 +53,8 @@ python review.py test code
 | The writer checks its own text | 16 of 21 | 788 |
 | A second AI is the reviewer | 16 of 21 | 676 |
 | Normal code is the reviewer | **21 of 21** | 351 |
+
+Two honest notes: the code reviewer uses the same checklist as the final score, and the AI reviewer never saw that list, so the code has an advantage. And the check is free, but the extra rounds are not (351 tokens against 210).
 
 **If code can check it, let code check it.** Use an AI reviewer for things that you can't count.
 
@@ -103,7 +105,7 @@ In my first version, the reviewer had to send the corrected answer. It wrote "No
 ---
 
 ## What big tests say
-[Google Research](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/) tested 180 setups of agents (January 2026):
+[Google Research](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/) tested 180 setups of agents (January 2026; the [newest version of the paper](https://arxiv.org/abs/2512.08296) has 260):
 - On a finance job with independent parts, a team with a leader was **81% better** than one agent.
 - On jobs where every step needs the last one, all teams were **39 to 70% worse**.
 
