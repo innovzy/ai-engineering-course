@@ -31,6 +31,7 @@ This course gives you a practical base in AI engineering: 20 short lessons with 
 | 16 | 1 Agent or 10? Multi-Agent AI Systems | [▶️ Watch](https://youtu.be/X4H6TaXh3z8) | [Open the lab](lesson-16/README.md) | [Folder](lesson-16) |
 | 17 | Is Your AI Good? Evals: How to Test Your AI | [▶️ Watch](https://youtu.be/8aiDKgzeveo) | [Open the lab](lesson-17/README.md) | [Folder](lesson-17) |
 | 18 | Prompt Injection & AI Security | [▶️ Watch](https://youtu.be/o4LgBymog2Y) | [Open the lab](lesson-18/README.md) | [Folder](lesson-18) |
+| 19 | Fine-Tune Your Own AI Model | [▶️ Watch](https://youtu.be/WKYnxkac9Vg) | [Open the lab](lesson-19/README.md) | [Folder](lesson-19) |
 
 New lessons are added here as the videos are published.
 
@@ -138,11 +139,16 @@ ai-engineering-course/
 │   ├── questions.json, run_tests.py  Lab 1: 20 test questions
 │   ├── prompt_v1.txt … prompt_v5.txt  five versions of the prompt
 │   └── judge.py, marked.json  Lab 2: the AI judge and its own test
-└── lesson-18/
+├── lesson-18/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── ai.py          asks Gemini
+│   ├── shop_bot.py, attacks.json  Lab 1: ten attacks on our own chatbot
+│   └── office_agent.py, mails.json  Lab 2: an agent, a hidden order and four protections
+└── lesson-19/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── ai.py          asks Gemini
-    ├── shop_bot.py, attacks.json  Lab 1: ten attacks on our own chatbot
-    └── office_agent.py, mails.json  Lab 2: an agent, a hidden order and four protections
+    ├── old_tickets.json, new_tickets.json  400 tickets to learn, 40 for the exam
+    ├── fine_tune.py, ask_model.py  Lab 1: train a tiny model, then ask it
+    └── compare.py, ai.py  Lab 2: five ways for the same job
 ```
 
 ## Before you start
