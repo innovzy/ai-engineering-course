@@ -1,0 +1,162 @@
+[
+{
+"text": "The computer switches off by itself.",
+"team": "DEVICE"
+},
+{
+"text": "The fan is so loud that my colleagues complain.",
+"team": "DEVICE"
+},
+{
+"text": "From home, I can't connect to the company.",
+"team": "NETWORK"
+},
+{
+"text": "Wi-Fi is gone on the whole floor.",
+"team": "NETWORK"
+},
+{
+"text": "My calendar in Outlook is empty since the update.",
+"team": "ACCOUNT"
+},
+{
+"text": "The travel app doesn't accept my hotel bill.",
+"team": "FINANCE"
+},
+{
+"text": "My headset has sound only on the left side.",
+"team": "DEVICE"
+},
+{
+"text": "The copy machine eats the paper.",
+"team": "NETWORK"
+},
+{
+"text": "My external monitor flickers.",
+"team": "DEVICE"
+},
+{
+"text": "How can I send a mail with a 40 MB attachment?",
+"team": "ACCOUNT"
+},
+{
+"text": "Coffee went over my keyboard.",
+"team": "DEVICE"
+},
+{
+"text": "I forgot my password over the holidays.",
+"team": "ACCOUNT"
+},
+{
+"text": "The scanner sends nothing to my folder.",
+"team": "NETWORK"
+},
+{
+"text": "My mails arrive two hours late.",
+"team": "ACCOUNT"
+},
+{
+"text": "Our licence for Photoshop runs out on Friday.",
+"team": "FINANCE"
+},
+{
+"text": "There is a crack in my screen.",
+"team": "DEVICE"
+},
+{
+"text": "The printer says toner is low.",
+"team": "NETWORK"
+},
+{
+"text": "We have a trainee from tomorrow. What does she need to get in?",
+"team": "ACCOUNT"
+},
+{
+"text": "Please give Priya the same rights as Tom, she joined us today.",
+"team": "ACCOUNT"
+},
+{
+"text": "The battery of my notebook is empty after one hour.",
+"team": "DEVICE"
+},
+{
+"text": "I can't enter my hours for last Friday.",
+"team": "FINANCE"
+},
+{
+"text": "The system says that my user is blocked.",
+"team": "ACCOUNT"
+},
+{
+"text": "My payslip shows the wrong amount.",
+"team": "FINANCE"
+},
+{
+"text": "My mouse jumps over the whole screen.",
+"team": "DEVICE"
+},
+{
+"text": "I changed my PIN and now nothing lets me in.",
+"team": "ACCOUNT"
+},
+{
+"text": "I get a message that my mailbox has no more space.",
+"team": "ACCOUNT"
+},
+{
+"text": "A supplier says that the invoice was never sent.",
+"team": "FINANCE"
+},
+{
+"text": "The salary app opens a blank page.",
+"team": "FINANCE"
+},
+{
+"text": "Everything I print comes out pink.",
+"team": "NETWORK"
+},
+{
+"text": "I can't reach the internet from the meeting room.",
+"team": "NETWORK"
+},
+{
+"text": "I can't log in, the password box shakes and goes red.",
+"team": "ACCOUNT"
+},
+{
+"text": "I need Excel for a new project, who pays for it?",
+"team": "FINANCE"
+},
+{
+"text": "The invoice program crashes when I press save.",
+"team": "FINANCE"
+},
+{
+"text": "My holiday days are wrong in the time sheet.",
+"team": "FINANCE"
+},
+{
+"text": "The letter E on my laptop doesn't react.",
+"team": "DEVICE"
+},
+{
+"text": "My VPN breaks when I am in a call.",
+"team": "NETWORK"
+},
+{
+"text": "I left my charger in the train.",
+"team": "DEVICE"
+},
+{
+"text": "My trip to Pune is not in the travel program.",
+"team": "FINANCE"
+},
+{
+"text": "Web pages need a minute to open.",
+"team": "NETWORK"
+},
+{
+"text": "Page 2 is always white when I print.",
+"team": "NETWORK"
+}
+]

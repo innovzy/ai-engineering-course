@@ -1,0 +1,1602 @@
+[
+{
+"text": "My computer makes a loud noise. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, my laptop gets very hot. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "The time sheet cannot open my file. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, the internet is very slow. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? The licence of our drawing program must be paid.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, my computer does not start. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: the new person in our team has no account yet!",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, Outlook is very slow today. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "The internet shows an error. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the invoice program has the wrong number. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the licence of our drawing program is not valid any more",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: the big copy machine has a paper jam!",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the scanner prints empty pages",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? The network cable is very slow.",
+"team": "NETWORK"
+},
+{
+"text": "The time sheet shows the wrong month. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: a new licence is needed for my project!",
+"team": "FINANCE"
+},
+{
+"text": "The licence for Excel must be paid. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "A new licence is not valid any more. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The docking station makes a loud noise.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? The notebook fell on the floor.",
+"team": "DEVICE"
+},
+{
+"text": "Hello, the licence of our drawing program is not valid any more.",
+"team": "FINANCE"
+},
+{
+"text": "Hello, my mouse stopped working.",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: the second monitor is missing!",
+"team": "DEVICE"
+},
+{
+"text": "The network cable is not there in room 12. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the scanner is offline!",
+"team": "NETWORK"
+},
+{
+"text": "Problem: Outlook is very slow today",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: my computer has a black screen!",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the VPN shows an error.",
+"team": "NETWORK"
+},
+{
+"text": "The mail program is full. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hi, since this morning the invoice program closes by itself.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the licence for Excel ends next week",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: the notebook has a black screen!",
+"team": "DEVICE"
+},
+{
+"text": "The mail program does not start. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "The notebook has a black screen. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Hello, the printer on floor 2 does not print.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the travel app does not save my hours. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "The second monitor needs to be replaced. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning my computer gets very hot.",
+"team": "DEVICE"
+},
+{
+"text": "The travel app closes by itself. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the internet shows an error",
+"team": "NETWORK"
+},
+{
+"text": "The licence for Excel ends next week. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "The scanner does not print. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning the licence for Excel is not valid any more.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? My headset stopped working.",
+"team": "DEVICE"
+},
+{
+"text": "The second monitor stopped working. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: a new licence must be paid!",
+"team": "FINANCE"
+},
+{
+"text": "Hello, the big copy machine prints only half of the page.",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the network cable shows an error.",
+"team": "NETWORK"
+},
+{
+"text": "Problem: my laptop has a black screen",
+"team": "DEVICE"
+},
+{
+"text": "Our new student has no account yet. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "My e-mail does not start. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, a new colleague has no account yet. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hi, since this morning the mail program does not start.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the internet is not there in room 12",
+"team": "NETWORK"
+},
+{
+"text": "My mailbox asks for a login all the time. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the big copy machine is offline.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the password for my account was locked!",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the docking station has a broken key. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "My headset has a bad contact. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning my mouse is missing.",
+"team": "DEVICE"
+},
+{
+"text": "Problem: my mouse has a bad contact",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: the printer on floor 2 prints only half of the page!",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning the charger is broken.",
+"team": "DEVICE"
+},
+{
+"text": "Problem: a new colleague starts on Monday and needs access",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the travel app has the wrong number!",
+"team": "FINANCE"
+},
+{
+"text": "Hello, my mouse is missing.",
+"team": "DEVICE"
+},
+{
+"text": "Problem: the internet does not connect at home",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the VPN does not connect at home.",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the docking station has a broken key.",
+"team": "DEVICE"
+},
+{
+"text": "The invoice program cannot open my file. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The docking station does not start.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning my pin is too old and I cannot change it.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the licence for Excel is needed for my project. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the docking station has a broken key.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? The printer on floor 2 has a paper jam.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the travel app cannot open my file. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "A new colleague has no account yet. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "My mouse has a bad contact. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the printer on floor 2 prints only half of the page.",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning the licence of our drawing program is not valid any more.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the time sheet closes by itself.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The invoice program closes by itself.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the salary app closes by itself",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the travel app shows the wrong month.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, our new student has no account yet. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the wireless network stops every ten minutes.",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? The VPN stops every ten minutes.",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning the licence of our drawing program ends next week.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, a new licence ends next week. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The network cable stops every ten minutes.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: Outlook does not start!",
+"team": "ACCOUNT"
+},
+{
+"text": "The notebook has a black screen. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the VPN stops every ten minutes. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the new person in our team starts on Monday and needs access. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the printer on floor 2 is offline!",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning my pin is not accepted.",
+"team": "ACCOUNT"
+},
+{
+"text": "The VPN stops every ten minutes. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, my laptop has a broken key. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning my login is wrong after my holiday.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, our new student needs all rights like me. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: my login is not accepted!",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the licence of our drawing program ends next week",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning my laptop has a broken key.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning my login is too old and I cannot change it.",
+"team": "ACCOUNT"
+},
+{
+"text": "My e-mail is full. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Can somebody look at this? The network cable does not connect at home.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the salary app shows the wrong month. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: my pin is too old and I cannot change it!",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: my headset needs to be replaced",
+"team": "DEVICE"
+},
+{
+"text": "Problem: the new person in our team starts on Monday and needs access",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the VPN does not connect at home",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the VPN is not there in room 12.",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? My mouse needs to be replaced.",
+"team": "DEVICE"
+},
+{
+"text": "My pin is wrong after my holiday. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the notebook fell on the floor!",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: the invoice program has the wrong number!",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, my password is not accepted. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: our new student needs all rights like me!",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the keyboard stopped working",
+"team": "DEVICE"
+},
+{
+"text": "Outlook is very slow today. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Hi, since this morning the keyboard is missing.",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: the VPN is not there in room 12!",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the network cable stops every ten minutes!",
+"team": "NETWORK"
+},
+{
+"text": "Hello, a new colleague needs all rights like me.",
+"team": "ACCOUNT"
+},
+{
+"text": "My mailbox is very slow today. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the charger needs to be replaced.",
+"team": "DEVICE"
+},
+{
+"text": "The second monitor has a bad contact. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the big copy machine prints empty pages.",
+"team": "NETWORK"
+},
+{
+"text": "Hello, our new student has no account yet.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the printer does not print!",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the invoice program shows an error!",
+"team": "FINANCE"
+},
+{
+"text": "My computer does not start. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the scanner has a paper jam. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "The scanner needs new toner. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? The wireless network shows an error.",
+"team": "NETWORK"
+},
+{
+"text": "My headset needs to be replaced. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "The VPN shows an error. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the big copy machine is offline",
+"team": "NETWORK"
+},
+{
+"text": "The charger needs to be replaced. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? My mailbox does not show new mails.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the travel app does not save my hours.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the scanner prints only half of the page.",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the printer on floor 2 does not print",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning the VPN does not connect at home.",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the charger needs to be replaced",
+"team": "DEVICE"
+},
+{
+"text": "Problem: the big copy machine does not print",
+"team": "NETWORK"
+},
+{
+"text": "Hello, my headset has a bad contact.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the internet does not connect at home.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the big copy machine needs new toner. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning the travel app cannot open my file.",
+"team": "FINANCE"
+},
+{
+"text": "The charger is broken. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the charger needs to be replaced.",
+"team": "DEVICE"
+},
+{
+"text": "Hello, the licence of our drawing program must be paid.",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: my e-mail cannot send big files!",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the invoice program has the wrong number",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? My login does not work any more.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, my password is not accepted.",
+"team": "ACCOUNT"
+},
+{
+"text": "The keyboard is missing. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Problem: my e-mail is very slow today",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the travel app cannot open my file",
+"team": "FINANCE"
+},
+{
+"text": "A new colleague starts on Monday and needs access. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, my e-mail is full. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the VPN is not there in room 12. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the scanner prints empty pages!",
+"team": "NETWORK"
+},
+{
+"text": "Outlook is very slow today. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the time sheet does not save my hours!",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The licence of our drawing program ends next week.",
+"team": "FINANCE"
+},
+{
+"text": "Our new student needs all rights like me. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the time sheet has the wrong number!",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The keyboard has a bad contact.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the wireless network does not connect at home.",
+"team": "NETWORK"
+},
+{
+"text": "The printer needs new toner. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "The time sheet closes by itself. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, the salary app has the wrong number. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the scanner needs new toner",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the licence for Excel must be paid",
+"team": "FINANCE"
+},
+{
+"text": "Hello, the invoice program does not save my hours.",
+"team": "FINANCE"
+},
+{
+"text": "The VPN is not there in room 12. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the network cable shows an error",
+"team": "NETWORK"
+},
+{
+"text": "My e-mail asks for a login all the time. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the new person in our team needs all rights like me. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hi, since this morning the keyboard needs to be replaced.",
+"team": "DEVICE"
+},
+{
+"text": "Outlook asks for a login all the time. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the password for my account was locked",
+"team": "ACCOUNT"
+},
+{
+"text": "My mailbox does not start. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the invoice program shows an error. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The salary app has the wrong number.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: a new colleague has no account yet",
+"team": "ACCOUNT"
+},
+{
+"text": "The scanner prints only half of the page. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the wireless network is not there in room 12.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the salary app closes by itself!",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, the charger stopped working. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "Hello, the licence of our drawing program is needed for my project.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the time sheet shows the wrong month.",
+"team": "FINANCE"
+},
+{
+"text": "The salary app shows the wrong month. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, the big copy machine is offline. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the invoice program cannot open my file.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the VPN is very slow",
+"team": "NETWORK"
+},
+{
+"text": "Outlook does not show new mails. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Hi, since this morning my computer fell on the floor.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? A new licence must be paid.",
+"team": "FINANCE"
+},
+{
+"text": "Hello, a new colleague has no account yet.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the password for my account is not accepted!",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, our new student needs all rights like me.",
+"team": "ACCOUNT"
+},
+{
+"text": "The licence for Excel is needed for my project. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the docking station fell on the floor.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the time sheet closes by itself. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "My computer gets very hot. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? The VPN shows an error.",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the VPN is not there in room 12",
+"team": "NETWORK"
+},
+{
+"text": "The internet is not there in room 12. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: my headset needs to be replaced!",
+"team": "DEVICE"
+},
+{
+"text": "The time sheet shows an error. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the notebook has a broken key",
+"team": "DEVICE"
+},
+{
+"text": "The travel app does not save my hours. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the docking station has a broken key",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning my e-mail asks for a login all the time.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the VPN does not connect at home!",
+"team": "NETWORK"
+},
+{
+"text": "Hello, my mouse is broken.",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: my e-mail asks for a login all the time!",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the time sheet shows an error!",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? My login is not accepted.",
+"team": "ACCOUNT"
+},
+{
+"text": "My computer gets very hot. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Problem: the charger stopped working",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the printer prints only half of the page. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the second monitor has a bad contact!",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? The docking station has a black screen.",
+"team": "DEVICE"
+},
+{
+"text": "The salary app cannot open my file. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Hello, the password for my account does not work any more.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: my computer fell on the floor!",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the time sheet does not save my hours. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the mail program is full.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the wireless network stops every ten minutes!",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning a new colleague starts on Monday and needs access.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: my password is too old and I cannot change it!",
+"team": "ACCOUNT"
+},
+{
+"text": "Can somebody look at this? The licence for Excel ends next week.",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: the keyboard is broken!",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the printer on floor 2 does not print. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "My laptop gets very hot. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "My computer has a black screen. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "The travel app cannot open my file. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "The notebook does not start. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the docking station does not start. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "The charger has a bad contact. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Hello, my e-mail is full.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: my laptop gets very hot",
+"team": "DEVICE"
+},
+{
+"text": "Problem: the big copy machine prints empty pages",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? My computer has a black screen.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? The new person in our team needs all rights like me.",
+"team": "ACCOUNT"
+},
+{
+"text": "Our new student starts on Monday and needs access. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the invoice program shows the wrong month.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the notebook gets very hot.",
+"team": "DEVICE"
+},
+{
+"text": "Hello, my pin does not work any more.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the printer needs new toner. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning Outlook cannot send big files.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the mail program is full.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the big copy machine has a paper jam",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? A new licence ends next week.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: a new licence is not valid any more",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The mail program does not show new mails.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the licence of our drawing program is needed for my project",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, my mailbox is full. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the second monitor needs to be replaced",
+"team": "DEVICE"
+},
+{
+"text": "Hello, my headset is missing.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the travel app shows an error.",
+"team": "FINANCE"
+},
+{
+"text": "My mailbox is full. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Can somebody look at this? Our new student needs all rights like me.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the travel app shows an error",
+"team": "FINANCE"
+},
+{
+"text": "A new colleague needs all rights like me. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the printer needs new toner.",
+"team": "NETWORK"
+},
+{
+"text": "The licence of our drawing program is needed for my project. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "The printer prints empty pages. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "The travel app shows the wrong month. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: the big copy machine needs new toner!",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning our new student needs all rights like me.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the mail program is very slow today!",
+"team": "ACCOUNT"
+},
+{
+"text": "The charger stopped working. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "The wireless network shows an error. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "The mail program asks for a login all the time. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the printer prints only half of the page!",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? The second monitor is broken.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the travel app does not save my hours.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, my laptop does not start. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "My mouse is missing. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the salary app shows an error. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: the printer needs new toner!",
+"team": "NETWORK"
+},
+{
+"text": "The big copy machine is offline. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "The invoice program cannot open my file. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The salary app shows an error.",
+"team": "FINANCE"
+},
+{
+"text": "Hello, the network cable is not there in room 12.",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the mail program does not show new mails.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the internet is very slow.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the VPN shows an error!",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the printer on floor 2 prints only half of the page. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: my laptop has a broken key!",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the notebook has a black screen. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the licence for Excel is not valid any more. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? My headset has a bad contact.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the new person in our team has no account yet. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "The travel app shows an error. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? My laptop makes a loud noise.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the network cable does not connect at home. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the notebook fell on the floor",
+"team": "DEVICE"
+},
+{
+"text": "The time sheet does not save my hours. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "The network cable stops every ten minutes. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Hi, since this morning the licence for Excel must be paid.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The scanner prints only half of the page.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, the notebook fell on the floor. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the licence of our drawing program ends next week. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Hello, the time sheet cannot open my file.",
+"team": "FINANCE"
+},
+{
+"text": "Urgent: the licence for Excel is needed for my project!",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the licence for Excel is needed for my project",
+"team": "FINANCE"
+},
+{
+"text": "Hello, a new licence is needed for my project.",
+"team": "FINANCE"
+},
+{
+"text": "The wireless network is very slow. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the mail program is very slow today.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the docking station gets very hot!",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the licence of our drawing program is needed for my project.",
+"team": "FINANCE"
+},
+{
+"text": "The printer on floor 2 prints empty pages. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, my password is too old and I cannot change it. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the password for my account is wrong after my holiday. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the new person in our team needs all rights like me.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hi, since this morning my headset needs to be replaced.",
+"team": "DEVICE"
+},
+{
+"text": "Hello, my mailbox asks for a login all the time.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: the salary app shows the wrong month",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning the invoice program has the wrong number.",
+"team": "FINANCE"
+},
+{
+"text": "Hello, the notebook has a black screen.",
+"team": "DEVICE"
+},
+{
+"text": "Problem: my computer gets very hot",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: the printer on floor 2 needs new toner!",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? A new colleague needs all rights like me.",
+"team": "ACCOUNT"
+},
+{
+"text": "Can somebody look at this? The salary app shows the wrong month.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, my laptop fell on the floor. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the wireless network shows an error. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "The VPN is very slow. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the scanner prints only half of the page!",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the licence for Excel ends next week.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning Outlook is very slow today.",
+"team": "ACCOUNT"
+},
+{
+"text": "The licence of our drawing program is needed for my project. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, the licence of our drawing program must be paid. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "The network cable shows an error. I already did a restart.",
+"team": "NETWORK"
+},
+{
+"text": "My mouse stopped working. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? The licence of our drawing program is not valid any more.",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning my mouse has a bad contact.",
+"team": "DEVICE"
+},
+{
+"text": "Hello, my computer has a broken key.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the password for my account is not accepted.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, my password was locked.",
+"team": "ACCOUNT"
+},
+{
+"text": "My laptop fell on the floor. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "Can somebody look at this? The scanner is offline.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, my headset is missing. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, the keyboard has a bad contact. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "The new person in our team needs all rights like me. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the time sheet cannot open my file. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, the mail program cannot send big files. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "My headset stopped working. I already did a restart.",
+"team": "DEVICE"
+},
+{
+"text": "My mailbox does not start. Please help!",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: our new student starts on Monday and needs access",
+"team": "ACCOUNT"
+},
+{
+"text": "Can somebody look at this? The big copy machine needs new toner.",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the docking station fell on the floor",
+"team": "DEVICE"
+},
+{
+"text": "My pin is wrong after my holiday. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, my computer makes a loud noise. Thank you.",
+"team": "DEVICE"
+},
+{
+"text": "The licence of our drawing program must be paid. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "My e-mail cannot send big files. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the travel app has the wrong number. Thank you.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The licence for Excel is needed for my project.",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? My computer has a broken key.",
+"team": "DEVICE"
+},
+{
+"text": "Hi, since this morning the charger has a bad contact.",
+"team": "DEVICE"
+},
+{
+"text": "Problem: the travel app shows the wrong month",
+"team": "FINANCE"
+},
+{
+"text": "Hi, since this morning my mouse needs to be replaced.",
+"team": "DEVICE"
+},
+{
+"text": "Urgent: Outlook does not show new mails!",
+"team": "ACCOUNT"
+},
+{
+"text": "Can somebody look at this? The printer on floor 2 is offline.",
+"team": "NETWORK"
+},
+{
+"text": "The travel app has the wrong number. I already did a restart.",
+"team": "FINANCE"
+},
+{
+"text": "Good morning, the scanner is offline. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the big copy machine is offline!",
+"team": "NETWORK"
+},
+{
+"text": "Hello, the salary app cannot open my file.",
+"team": "FINANCE"
+},
+{
+"text": "The time sheet has the wrong number. Please help!",
+"team": "FINANCE"
+},
+{
+"text": "Hello, the big copy machine prints empty pages.",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, my e-mail is very slow today. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hello, the internet does not connect at home.",
+"team": "NETWORK"
+},
+{
+"text": "Urgent: the time sheet closes by itself!",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? The wireless network is not there in room 12.",
+"team": "NETWORK"
+},
+{
+"text": "My password does not work any more. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Hi, since this morning my mailbox is full.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the internet is very slow!",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? The second monitor is missing.",
+"team": "DEVICE"
+},
+{
+"text": "Good morning, a new colleague starts on Monday and needs access. Thank you.",
+"team": "ACCOUNT"
+},
+{
+"text": "Good morning, the wireless network does not connect at home. Thank you.",
+"team": "NETWORK"
+},
+{
+"text": "The docking station has a broken key. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "The keyboard has a bad contact. Please help!",
+"team": "DEVICE"
+},
+{
+"text": "Hello, the time sheet does not save my hours.",
+"team": "FINANCE"
+},
+{
+"text": "Problem: the invoice program closes by itself",
+"team": "FINANCE"
+},
+{
+"text": "Can somebody look at this? My mailbox asks for a login all the time.",
+"team": "ACCOUNT"
+},
+{
+"text": "The new person in our team starts on Monday and needs access. I already did a restart.",
+"team": "ACCOUNT"
+},
+{
+"text": "Urgent: the printer is offline!",
+"team": "NETWORK"
+},
+{
+"text": "Can somebody look at this? The password for my account does not work any more.",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: my password is not accepted",
+"team": "ACCOUNT"
+},
+{
+"text": "Problem: our new student needs all rights like me",
+"team": "ACCOUNT"
+},
+{
+"text": "Can somebody look at this? The wireless network stops every ten minutes.",
+"team": "NETWORK"
+},
+{
+"text": "The network cable is not there in room 12. Please help!",
+"team": "NETWORK"
+},
+{
+"text": "Problem: the second monitor has a bad contact",
+"team": "DEVICE"
+},
+{
+"text": "Problem: the network cable does not connect at home",
+"team": "NETWORK"
+},
+{
+"text": "Good morning, my mailbox does not show new mails. Thank you.",
+"team": "ACCOUNT"
+}
+]
