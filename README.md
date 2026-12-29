@@ -26,6 +26,7 @@ Made for IT professionals: developers, testers, architects, leads and managers.
 | 13 | Function Calling: How AI Uses Tools | [▶️ Watch](https://youtu.be/dPlz-DRYtIA) | [Open the lab](lesson-13/README.md) | [Folder](lesson-13) |
 | 14 | AI Agents: Build Your First Agent, with Safety Rules | [▶️ Watch](https://youtu.be/RXv82asj3rk) | [Open the lab](lesson-14/README.md) | [Folder](lesson-14) |
 | 15 | What Is MCP? Build Your Own MCP Server | [▶️ Watch](https://youtu.be/5onOv6lt7wg) | [Open the lab](lesson-15/README.md) | [Folder](lesson-15) |
+| 16 | 1 Agent or 10? Multi-Agent AI Systems | [▶️ Watch](https://youtu.be/X4H6TaXh3z8) | [Open the lab](lesson-16/README.md) | [Folder](lesson-16) |
 
 New lessons are added here as the videos are published.
 
@@ -112,13 +113,20 @@ ai-engineering-course/
 │   ├── agent.py       Lab 2: the agent repairs, with four safety rules
 │   ├── test_agent.py  runs the agent many times and counts
 │   └── company.py, outages.json  the made-up company and its problems
-└── lesson-15/
+├── lesson-15/
+│   ├── README.md      step-by-step lab guide, Windows and Mac
+│   ├── look.py        shows the tools of any MCP server
+│   ├── ask_mcp.py     the AI uses an MCP server
+│   ├── tickets_server.py, tickets.json  Lab 2: our own server, made-up tickets
+│   ├── test_mcp.py    test with 8 questions
+│   └── bad_server.py  safety test: a bad copy of our server
+└── lesson-16/
     ├── README.md      step-by-step lab guide, Windows and Mac
-    ├── look.py        shows the tools of any MCP server
-    ├── ask_mcp.py     the AI uses an MCP server
-    ├── tickets_server.py, tickets.json  Lab 2: our own server, made-up tickets
-    ├── test_mcp.py    test with 8 questions
-    └── bad_server.py  safety test: a bad copy of our server
+    ├── ai.py          asks Gemini and counts the tokens
+    ├── review.py, notes.json  Lab 1: a writer and a reviewer
+    ├── team.py        Lab 2: one agent against a team
+    ├── offers/, move/  made-up offers and notes for Lab 2
+    └── offers_solution.json, move_solution.json  the right answers
 ```
 
 ## Before you start
