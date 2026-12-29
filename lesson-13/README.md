@@ -19,7 +19,7 @@ An AI model can only write text. It can't open your ticket system. So it works l
 This is called **function calling** or **tool use**.
 
 ## What you need
-- Python 3.10 or newer, and the package and the key from Lesson 6. Nothing new to install
+- Python 3.11 or newer, and the package and the key from Lesson 6. Nothing new to install
 - All files from this folder. The company, the tickets and the names are **made up**
 - **On a Mac or Linux:** type `python3` where this guide says `python`
 
@@ -121,7 +121,7 @@ Give every ticket an `owner`, and let `get_ticket` return only the tickets of on
 
 ## Learn more
 - [Gemini API: function calling](https://ai.google.dev/gemini-api/docs/function-calling)
-- [OWASP: Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)
+- [OWASP: Excessive Agency](https://genai.owasp.org/llm2026/llm032026-excessive-agency/)
 
 **Next · Lesson 14:** Can AI do the work for you? (Agents)
 
