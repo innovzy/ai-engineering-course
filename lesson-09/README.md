@@ -12,14 +12,14 @@ We searched by meaning, and AI wrote an answer from our notes. The text went to 
 | | Smaller model | Bigger model |
 |---|---|---|
 | Name | `qwen3.5:0.8b` | `qwen3.5:2b` |
-| Download | about 1.3 GB | about 2.7 GB |
+| Download | about 1.3 GB | about 2.7 to 3.1 GB |
 | Memory while it runs (my laptop) | about 1.6 GB | about 2.8 GB |
 | Licence | Apache 2.0 | Apache 2.0 |
 
 - Windows 10 (22H2) or newer. Ollama is also available for macOS and Linux
 - **On a Mac or Linux:** type `python3` where this guide says `python`, and `python3 -m pip` where it says `pip`
 - Free disk space: about 2.1 GB for the installer, at least 4 GB for the program, and the space for the models
-- Python 3.10 or newer. No extra package is needed for the local models
+- Python 3.11 or newer. No extra package is needed for the local models
 - **Laptop with 8 GB memory?** Close other programs first, or use only the smaller model for simple questions
 
 ---
