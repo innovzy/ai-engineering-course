@@ -25,7 +25,7 @@ After every change, run the same test again. Is the new version better or worse?
 | A person | The best way | Slow, so check only a small part |
 
 ## What you need
-- Python 3.10 or newer, and the package and the key from Lesson 6. Nothing new to install
+- Python 3.11 or newer, and the package and the key from Lesson 6. Nothing new to install
 - All files from this folder. The company and its handbook are **made up**
 - **On a Mac or Linux:** type `python3` where this guide says `python`
 
@@ -52,13 +52,14 @@ One question looks like this:
 ```
 python run_tests.py v1
 ```
-**My real result:** 14 of 20. All simple questions and exceptions were right, but 0 of 6 when the handbook has no answer. The bot was friendly, but nobody learned who to ask.
+**My real result:** 14 of 20. All simple questions and exceptions were right, but 0 of 6 when the handbook has no answer. The bot was friendly, but nobody learned who to ask. To be fair: version 1 was never told to say "Please ask HR". So these six answers did not follow our company rule. That does not always mean that the bot invented something.
 
 ### Step 3 — Read every mistake
 In my first test, two answers were marked wrong, but they were right. The bot only said it in other words. So I repaired the **test**, not the bot. Ask three questions for every mistake: Is the test wrong? Is the prompt not clear? Or is the answer missing in the handbook? Use `--all` to see the right answers, too:
 ```
 python run_tests.py v1 --all
 ```
+Read the right answers, too. A simple word check can also accept a wrong answer.
 
 ### Step 4 — Compare the versions
 ```
