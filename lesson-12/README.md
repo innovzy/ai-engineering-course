@@ -17,7 +17,7 @@ When an answer is wrong, ask one question: **was the right page found?**
 | Yes | In the answer | Two documents say different things, or an important part was cut off |
 
 ## What you need
-- Python 3.10 or newer, and the package and the key from Lesson 6
+- Python 3.11 or newer, and the package and the key from Lesson 6
 - All files from this folder. In `documents` there are six PDFs of a **made-up** company: the four from Lesson 11, a phone list, and the **old** travel policy of 2025
 - `pages_ai.json` already has the text of all pages, so you don't have to read the PDFs again. For your own PDFs, use `python read_docs.py --ai` (you need `pip install pypdf`)
 - **On a Mac or Linux:** type `python3` where this guide says `python`

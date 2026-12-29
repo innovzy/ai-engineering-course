@@ -7,7 +7,7 @@ What do I get for each kilometre with my own car?,0\.30?\b,0\.25,travel-policy-2
 From how many dollars do I need a receipt?,\b15\b,\b10\b,travel-policy-2026.pdf:7
 My flight takes 7 hours. May I book premium economy?,\bno\b|\bnot\b|cannot,,travel-policy-2026.pdf:3
 How long must my password be?,14,,it-handbook.pdf:3
-Can field staff get a second screen?,\bno\b|\bnot\b,cannot be determined,equipment-list.pdf:1
+Can field staff get a second screen?,\bno\b|\bnot\b|cannot|can't,cannot be determined,equipment-list.pdf:1
 What may a phone for a manager cost?,600,,equipment-list.pdf:1
 Is it possible to repair the keyboard of a phone?,\bno\b|\bnot\b|cannot,,equipment-list.pdf:2
 What does a lost door card cost?,25,,office-agreement-scan.pdf:2
