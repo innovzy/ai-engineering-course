@@ -1,0 +1,3 @@
+log.jsonl
+.streamlit/secrets.toml
+__pycache__/
