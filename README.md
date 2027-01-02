@@ -17,20 +17,20 @@ This course gives you a practical base in AI engineering: 20 short lessons with 
 | 02 | How ChatGPT Works: Tokens, Context Window and Changing Answers | [▶️ Watch](https://youtu.be/f0W-eP3iHdE) | [Open the lab](lesson-02/README.md) | [Folder](lesson-02) |
 | 03 | Prompt Engineering Basics: Four Parts of a Clear Prompt | [▶️ Watch](https://youtu.be/7RW50t6EUa0) | [Open the lab](lesson-03/README.md) | [Folder](lesson-03) |
 | 04 | Prompting with Examples, Steps and JSON | [▶️ Watch](https://youtu.be/Efe8kVxaLrQ) | [Open the lab](lesson-04/README.md) | [Folder](lesson-04) |
-| 05 | AI Coding for Beginners: Ask, Run, Check and Fix | [▶️ Watch](https://youtu.be/8RfmLvnFVFU) | [Open the lab](lesson-05/README.md) | [Folder](lesson-05) |
+| 05 | Using ChatGPT to Write Python Code: Is It Right? | [▶️ Watch](https://youtu.be/8RfmLvnFVFU) | [Open the lab](lesson-05/README.md) | [Folder](lesson-05) |
 | 06 | Your First AI Program with Python and the Gemini API | [▶️ Watch](https://youtu.be/TUSuTbqwFHc) | [Open the lab](lesson-06/README.md) | [Folder](lesson-06) |
 | 07 | Build Your Own AI Chatbot: Memory, Tests and a Web Page | [▶️ Watch](https://youtu.be/MppjSu67i6s) | [Open the lab](lesson-07/README.md) | [Folder](lesson-07) |
-| 08 | Search by Meaning: Embeddings, Hybrid Search and a First RAG | [▶️ Watch](https://youtu.be/3h9OkEcSrhg) | [Open the lab](lesson-08/README.md) | [Folder](lesson-08) |
-| 09 | Run AI on Your Own Laptop with Ollama | [▶️ Watch](https://youtu.be/Zy4mUSUJw80) | [Open the lab](lesson-09/README.md) | [Folder](lesson-09) |
-| 10 | Safe AI at Work: Hide Private Data and Stop Trick Messages | [▶️ Watch](https://youtu.be/bvGz3cdsvaE) | [Open the lab](lesson-10/README.md) | [Folder](lesson-10) |
+| 08 | Vector Embeddings Explained: Semantic Search in Python | [▶️ Watch](https://youtu.be/3h9OkEcSrhg) | [Open the lab](lesson-08/README.md) | [Folder](lesson-08) |
+| 09 | Ollama Tutorial for Beginners: Run AI on Your Laptop, Free | [▶️ Watch](https://youtu.be/Zy4mUSUJw80) | [Open the lab](lesson-09/README.md) | [Folder](lesson-09) |
+| 10 | Is ChatGPT Safe for Work? Hands-On Data Privacy Lab | [▶️ Watch](https://youtu.be/bvGz3cdsvaE) | [Open the lab](lesson-10/README.md) | [Folder](lesson-10) |
 | 11 | RAG: Ask Your PDFs, with Page Numbers and Quotes | [▶️ Watch](https://youtu.be/SiqjEdZryN0) | [Open the lab](lesson-11/README.md) | [Folder](lesson-11) |
-| 12 | Why RAG Gives Wrong Answers: Find the Reason, Fix It, Measure It | [▶️ Watch](https://youtu.be/WJ3PhyDopPg) | [Open the lab](lesson-12/README.md) | [Folder](lesson-12) |
+| 12 | How to Improve RAG Accuracy: From 10 to 20 Right out of 20 | [▶️ Watch](https://youtu.be/WJ3PhyDopPg) | [Open the lab](lesson-12/README.md) | [Folder](lesson-12) |
 | 13 | Function Calling: How AI Uses Tools | [▶️ Watch](https://youtu.be/dPlz-DRYtIA) | [Open the lab](lesson-13/README.md) | [Folder](lesson-13) |
 | 14 | AI Agents: Build Your First Agent, with Safety Rules | [▶️ Watch](https://youtu.be/RXv82asj3rk) | [Open the lab](lesson-14/README.md) | [Folder](lesson-14) |
-| 15 | What Is MCP? Build Your Own MCP Server | [▶️ Watch](https://youtu.be/5onOv6lt7wg) | [Open the lab](lesson-15/README.md) | [Folder](lesson-15) |
+| 15 | MCP Server Tutorial for Beginners: Build One in Python | [▶️ Watch](https://youtu.be/5onOv6lt7wg) | [Open the lab](lesson-15/README.md) | [Folder](lesson-15) |
 | 16 | 1 Agent or 10? Multi-Agent AI Systems | [▶️ Watch](https://youtu.be/X4H6TaXh3z8) | [Open the lab](lesson-16/README.md) | [Folder](lesson-16) |
 | 17 | Is Your AI Good? Evals: How to Test Your AI | [▶️ Watch](https://youtu.be/8aiDKgzeveo) | [Open the lab](lesson-17/README.md) | [Folder](lesson-17) |
-| 18 | Prompt Injection & AI Security | [▶️ Watch](https://youtu.be/o4LgBymog2Y) | [Open the lab](lesson-18/README.md) | [Folder](lesson-18) |
+| 18 | Prompt Injection Attack Examples: I Attacked My Own AI | [▶️ Watch](https://youtu.be/o4LgBymog2Y) | [Open the lab](lesson-18/README.md) | [Folder](lesson-18) |
 | 19 | Fine-Tune Your Own AI Model | [▶️ Watch](https://youtu.be/WKYnxkac9Vg) | [Open the lab](lesson-19/README.md) | [Folder](lesson-19) |
 | 20 | Deploy Your AI App Online | [▶️ Watch](https://youtu.be/em1ToqCNoBk) | [Open the lab](lesson-20/README.md) | [Folder](lesson-20) |
 
